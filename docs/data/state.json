@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T04:00:04Z",
+ "generated": "2026-11-29T04:15:31Z",
  "repo": "https://github.com/dsleo/semaphore",
  "shadow": false,
  "coverage": {
@@ -25,7 +25,7 @@
    "link": "https://vigieau.gouv.fr",
    "area": "paris",
    "pub": null,
-   "fetched": "2026-11-29T04:00:04Z"
+   "fetched": "2026-11-29T04:15:32Z"
   }
  ],
  "headline": {
@@ -36,44 +36,18 @@
  },
  "hazards": {
   "heat": {
-   "level": 0,
-   "R": 0.0,
-   "H": 0.0,
-   "cand": 0,
+   "level": null,
+   "R": null,
+   "H": null,
+   "cand": null,
    "held": null,
-   "capped": false,
    "up": 0,
    "down_since": null,
    "domain": "weather",
-   "missing": [],
-   "indicators": [
-    {
-     "id": "heat.forecast",
-     "hazard": "heat",
-     "label": {
-      "fr": "Chaleur prévue (7 jours)",
-      "en": "Forecast heat (7 days)"
-     },
-     "value": "Tmax max 12 °C · Tmin max 9 °C · 3 j. depuis 2026-11-29: 8.0/3.5 °C",
-     "s": 0.0,
-     "w": 0.7,
-     "source": "weather",
-     "link": "https://open-meteo.com/",
-     "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "f3817f063e4c58d1",
-     "rule": {
-      "fr": "Seuil canicule Paris : moyenne 3 j. Tmax ≥ 31 °C et Tmin ≥ 21 °C (= 1). Un jour ≥ 40 °C = 1.",
-      "en": "Paris heatwave criterion: 3-day mean Tmax ≥ 31 °C and Tmin ≥ 21 °C (= 1). A day ≥ 40 °C = 1."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
-     "pub": null,
-     "kind": "forecast",
-     "area": "paris",
-     "fam": "heat"
-    }
-   ]
+   "missing": [
+    "weather"
+   ],
+   "indicators": []
   },
   "weather": {
    "level": 0,
@@ -85,86 +59,10 @@
    "up": 0,
    "down_since": null,
    "domain": "weather",
-   "missing": [],
+   "missing": [
+    "weather"
+   ],
    "indicators": [
-    {
-     "id": "weather.cold",
-     "hazard": "weather",
-     "label": {
-      "fr": "Froid prévu (3 jours)",
-      "en": "Forecast cold (3 days)"
-     },
-     "value": "Tmin 2 °C",
-     "s": 0.0,
-     "w": 0.7,
-     "source": "weather",
-     "link": "https://open-meteo.com/",
-     "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "f3817f063e4c58d1",
-     "rule": {
-      "fr": "0 °C = 0 ; −3 °C = 0,4 ; −8 °C = 1.",
-      "en": "0 °C = 0; −3 °C = 0.4; −8 °C = 1."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
-     "pub": null,
-     "kind": "forecast",
-     "area": "paris",
-     "fam": "weather"
-    },
-    {
-     "id": "weather.wind",
-     "hazard": "weather",
-     "label": {
-      "fr": "Rafales prévues (3 jours)",
-      "en": "Forecast gusts (3 days)"
-     },
-     "value": "30 km/h",
-     "s": 0.0,
-     "w": 0.7,
-     "source": "weather",
-     "link": "https://open-meteo.com/",
-     "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "f3817f063e4c58d1",
-     "rule": {
-      "fr": "60 km/h = 0 ; 80 = 0,4 ; 110 = 1.",
-      "en": "60 km/h = 0; 80 = 0.4; 110 = 1."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
-     "pub": null,
-     "kind": "forecast",
-     "area": "paris",
-     "fam": "weather"
-    },
-    {
-     "id": "weather.rain",
-     "hazard": "weather",
-     "label": {
-      "fr": "Pluie prévue en 24 h (3 jours)",
-      "en": "Forecast 24 h rain (3 days)"
-     },
-     "value": "6 mm",
-     "s": 0.0,
-     "w": 0.7,
-     "source": "weather",
-     "link": "https://open-meteo.com/",
-     "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "f3817f063e4c58d1",
-     "rule": {
-      "fr": "20 mm = 0 ; 40 = 0,5 ; 60 = 1 (risque d'inondation rapide).",
-      "en": "20 mm = 0; 40 = 0.5; 60 = 1 (flash-flood risk)."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
-     "pub": null,
-     "kind": "forecast",
-     "area": "paris",
-     "fam": "weather"
-    },
     {
      "id": "vigilance.weather",
      "hazard": "weather",
@@ -188,7 +86,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:05Z",
+     "fetched": "2026-11-29T04:15:33Z",
      "pub": "2026-11-28T15:00:00+00:00",
      "kind": "official",
      "area": "paris",
@@ -206,9 +104,7 @@
    "up": 0,
    "down_since": null,
    "domain": "power",
-   "missing": [
-    "eco2mix"
-   ],
+   "missing": [],
    "indicators": [
     {
      "id": "power.ecowatt",
@@ -233,9 +129,35 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:05Z",
+     "fetched": "2026-11-29T04:15:32Z",
      "pub": "2026-11-28",
      "kind": "official",
+     "area": "france",
+     "fam": "rte"
+    },
+    {
+     "id": "power.load",
+     "hazard": "power",
+     "label": {
+      "fr": "Consommation nationale vs prévision",
+      "en": "National load vs forecast"
+     },
+     "value": "52795 / 53500 MW (99%)",
+     "s": 0.0,
+     "w": 0.8,
+     "source": "eco2mix",
+     "link": "https://www.rte-france.com/eco2mix",
+     "query": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-tr/records?limit=1&where=consommation+is+not+null&order_by=date_heure+desc&select=date_heure%2Cconsommation%2Cprevision_j",
+     "sha": "6de72e2ae0acdb1a",
+     "rule": {
+      "fr": "Écart > 6 % entre consommation réelle et prévue : anomalie ; > 20 % : effondrement ou pic extrême.",
+      "en": "Gap > 6 % between actual and forecast load = anomaly; > 20 % = collapse or extreme peak."
+     },
+     "official": false,
+     "floor": 0,
+     "fetched": "2026-11-29T04:15:32Z",
+     "pub": "2026-11-29T04:00:00+00:00",
+     "kind": "observed",
      "area": "france",
      "fam": "rte"
     }
@@ -273,7 +195,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:05Z",
+     "fetched": "2026-11-29T04:15:32Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -299,7 +221,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:08Z",
+     "fetched": "2026-11-29T04:15:33Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -326,21 +248,21 @@
       "fr": "Seine à Paris-Austerlitz",
       "en": "Seine at Paris-Austerlitz"
      },
-     "value": "1.01 m · +0.20 m/jour",
+     "value": "1.01 m · +0.24 m/jour",
      "s": 0.0,
      "w": 0.6,
      "source": "seine",
      "link": "https://www.vigicrues.gouv.fr",
      "query": "https://hubeau.eaufrance.fr/api/v2/hydrometrie/observations_tr?code_entite=F700000103&grandeur_hydro=H&size=100&sort=desc&fields=date_obs,resultat_obs",
-     "sha": "cc79a9205f6d3c73",
+     "sha": "c18f9f34f4403ab5",
      "rule": {
       "fr": "Niveau 3 m = 0 ; 4 m = 0,4 ; 5 m = 0,8 ; 6 m = 1 (repères de crues 2016/2018 : ≈ 6 m). Montée > 0,3 m/jour compte. Seuils à confirmer avec Vigicrues.",
       "en": "Level 3 m = 0; 4 m = 0.4; 5 m = 0.8; 6 m = 1 (2016/2018 floods ≈ 6 m). Rise > 0.3 m/day counts. Thresholds to confirm with Vigicrues."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:08Z",
-     "pub": "2026-11-29T03:40:00Z",
+     "fetched": "2026-11-29T04:15:37Z",
+     "pub": "2026-11-29T04:00:00Z",
      "kind": "observed",
      "area": "paris",
      "fam": "flood"
@@ -368,7 +290,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:07Z",
+     "fetched": "2026-11-29T04:15:35Z",
      "pub": null,
      "kind": "official",
      "area": "paris",
@@ -411,7 +333,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
+     "fetched": "2026-11-29T04:15:32Z",
      "pub": null,
      "kind": "official",
      "area": "paris",
@@ -451,7 +373,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
+     "fetched": "2026-11-29T04:15:32Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -477,7 +399,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
+     "fetched": "2026-11-29T04:15:32Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -503,7 +425,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
+     "fetched": "2026-11-29T04:15:32Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -529,7 +451,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:04Z",
+     "fetched": "2026-11-29T04:15:34Z",
      "pub": null,
      "kind": "context",
      "area": "france",
@@ -548,14 +470,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "3ced3a5ee37c38f3",
+     "sha": "195aab050e4261a3",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:08Z",
+     "fetched": "2026-11-29T04:15:36Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -590,14 +512,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "3ced3a5ee37c38f3",
+     "sha": "195aab050e4261a3",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:08Z",
+     "fetched": "2026-11-29T04:15:36Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -637,7 +559,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:05Z",
+     "fetched": "2026-11-29T04:15:33Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -656,14 +578,14 @@
      "source": "news",
      "link": "https://www.cert.ssi.gouv.fr/alerte/",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "3ced3a5ee37c38f3",
+     "sha": "195aab050e4261a3",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-11-29T04:00:08Z",
+     "fetched": "2026-11-29T04:15:36Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -2321,7 +2243,7 @@
    "ok": true,
    "err": null,
    "n": 2,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2334,7 +2256,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2344,11 +2266,11 @@
   "eco2mix": {
    "name": "eco2mix national load (RTE via ODRE)",
    "link": "https://odre.opendatasoft.com/explore/dataset/eco2mix-national-tr/",
-   "ok": false,
-   "err": "IndexError: list index out of range",
-   "n": 0,
-   "last_ok": "2026-11-29T03:43:20Z",
-   "status": "late",
+   "ok": true,
+   "err": null,
+   "n": 1,
+   "last_ok": "2026-11-29T04:15:31Z",
+   "status": "current",
    "every": 60,
    "kind": "observed",
    "area": "france",
@@ -2357,11 +2279,11 @@
   "weather": {
    "name": "Forecast (Open-Meteo)",
    "link": "https://open-meteo.com/",
-   "ok": true,
-   "err": null,
-   "n": 4,
+   "ok": false,
+   "err": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+   "n": 0,
    "last_ok": "2026-11-29T04:00:04Z",
-   "status": "current",
+   "status": "late",
    "every": 360,
    "kind": "forecast",
    "area": "paris",
@@ -2373,7 +2295,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2386,7 +2308,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2399,7 +2321,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2412,7 +2334,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2425,7 +2347,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 360,
    "kind": "context",
@@ -2451,7 +2373,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 720,
    "kind": "official",
@@ -2464,7 +2386,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 360,
    "kind": "official",
@@ -2477,7 +2399,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2490,7 +2412,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 60,
    "kind": "reported",
@@ -2503,7 +2425,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-11-29T04:00:04Z",
+   "last_ok": "2026-11-29T04:15:31Z",
    "status": "current",
    "every": 43200,
    "kind": "context",
@@ -2697,7 +2619,7 @@
      "until": "2027-03-26T00:00:00Z"
     }
    ],
-   "fetched": "2026-11-29T04:00:05Z",
+   "fetched": "2026-11-29T04:15:33Z",
    "link": "https://opendata.paris.fr/explore/dataset/circulation_evenement/",
    "sha": "324532a1f9e7b12a"
   },
@@ -2775,7 +2697,7 @@
      "n": 20
     }
    ],
-   "fetched": "2026-11-29T04:00:08Z",
+   "fetched": "2026-11-29T04:15:36Z",
    "themes": {
     "transport": {
      "fr": "Transports et mobilisation",
@@ -2818,7 +2740,7 @@
      "en": "Health"
     }
    },
-   "sha": "3ced3a5ee37c38f3",
+   "sha": "195aab050e4261a3",
    "rule": {
     "fr": "Titres de moins de 36 h contenant un mot-clé de crise ET une référence à Paris/Île-de-France (ou à la France). Aucune interprétation : le titre est affiché tel que publié, avec le mot déclencheur.",
     "en": "Headlines under 36 h old containing a crisis keyword AND a reference to Paris/Île-de-France (or France). No interpretation: the headline is shown as published, with the trigger word."
