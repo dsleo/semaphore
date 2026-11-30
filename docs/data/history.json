@@ -150,5 +150,21 @@
     "value": "109 / 783 stations déclarantes (13.9%)"
    }
   ]
+ },
+ {
+  "ts": "2026-11-30T16:51:56Z",
+  "hazard": "fuel",
+  "from": 1,
+  "to": 0,
+  "R": 1.7,
+  "why": [
+   {
+    "label": {
+     "fr": "Stations SP95-E10 en rupture (Île-de-France)",
+     "en": "SP95-E10 stations out of stock (Île-de-France)"
+    },
+    "value": "79 / 769 stations déclarantes (10.3%)"
+   }
+  ]
  }
 ]
