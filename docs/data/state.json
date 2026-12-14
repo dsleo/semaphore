@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-14T20:52:01Z",
+ "generated": "2026-12-14T21:13:02Z",
  "repo": "https://github.com/dsleo/semaphore",
  "shadow": false,
  "coverage": {
-  "ok": 12,
-  "late": 3,
+  "ok": 13,
+  "late": 2,
   "down": 0,
   "total": 15
  },
@@ -25,7 +25,7 @@
    "link": "https://vigieau.gouv.fr",
    "area": "paris",
    "pub": null,
-   "fetched": "2026-12-14T20:52:01Z"
+   "fetched": "2026-12-14T21:13:02Z"
   }
  ],
  "headline": {
@@ -86,7 +86,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:02Z",
+     "fetched": "2026-12-14T21:13:03Z",
      "pub": "2026-12-14T15:00:00+00:00",
      "kind": "official",
      "area": "paris",
@@ -129,7 +129,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:01Z",
+     "fetched": "2026-12-14T21:13:03Z",
      "pub": "2026-12-13",
      "kind": "official",
      "area": "france",
@@ -142,21 +142,21 @@
       "fr": "Consommation nationale vs prévision",
       "en": "National load vs forecast"
      },
-     "value": "58881 / 58200 MW (101%)",
+     "value": "57998 / 57500 MW (101%)",
      "s": 0.0,
      "w": 0.8,
      "source": "eco2mix",
      "link": "https://www.rte-france.com/eco2mix",
      "query": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-tr/records?limit=1&where=consommation+is+not+null&order_by=date_heure+desc&select=date_heure%2Cconsommation%2Cprevision_j",
-     "sha": "d3c9eb89ce7106b7",
+     "sha": "f26641333561c9fe",
      "rule": {
       "fr": "Écart > 6 % entre consommation réelle et prévue : anomalie ; > 20 % : effondrement ou pic extrême.",
       "en": "Gap > 6 % between actual and forecast load = anomaly; > 20 % = collapse or extreme peak."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:01Z",
-     "pub": "2026-12-14T20:30:00+00:00",
+     "fetched": "2026-12-14T21:13:03Z",
+     "pub": "2026-12-14T20:45:00+00:00",
      "kind": "observed",
      "area": "france",
      "fam": "rte"
@@ -195,7 +195,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:02Z",
+     "fetched": "2026-12-14T21:13:03Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -221,7 +221,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:02Z",
+     "fetched": "2026-12-14T21:13:03Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -250,21 +250,21 @@
       "fr": "Seine à Paris-Austerlitz",
       "en": "Seine at Paris-Austerlitz"
      },
-     "value": "0.97 m · -0.24 m/jour",
+     "value": "0.96 m · -0.26 m/jour",
      "s": 0.0,
      "w": 0.6,
      "source": "seine",
      "link": "https://www.vigicrues.gouv.fr",
      "query": "https://hubeau.eaufrance.fr/api/v2/hydrometrie/observations_tr?code_entite=F700000103&grandeur_hydro=H&size=100&sort=desc&fields=date_obs,resultat_obs",
-     "sha": "8ec418c26e235b98",
+     "sha": "4e5b1bd5cf29e1a1",
      "rule": {
       "fr": "Niveau 3 m = 0 ; 4 m = 0,4 ; 5 m = 0,8 ; 6 m = 1 (repères de crues 2016/2018 : ≈ 6 m). Montée > 0,3 m/jour compte. Seuils à confirmer avec Vigicrues.",
       "en": "Level 3 m = 0; 4 m = 0.4; 5 m = 0.8; 6 m = 1 (2016/2018 floods ≈ 6 m). Rise > 0.3 m/day counts. Thresholds to confirm with Vigicrues."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:01Z",
-     "pub": "2026-12-14T20:40:00Z",
+     "fetched": "2026-12-14T21:13:03Z",
+     "pub": "2026-12-14T21:00:00Z",
      "kind": "observed",
      "area": "paris",
      "fam": "flood"
@@ -306,7 +306,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:01Z",
+     "fetched": "2026-12-14T21:13:02Z",
      "pub": null,
      "kind": "official",
      "area": "paris",
@@ -346,7 +346,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:01Z",
+     "fetched": "2026-12-14T21:13:02Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -372,7 +372,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:01Z",
+     "fetched": "2026-12-14T21:13:02Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -398,7 +398,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:01Z",
+     "fetched": "2026-12-14T21:13:02Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -424,7 +424,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:01Z",
+     "fetched": "2026-12-14T21:13:02Z",
      "pub": null,
      "kind": "context",
      "area": "france",
@@ -443,14 +443,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "bcee563974906e37",
+     "sha": "6d42a566e49f6674",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:02Z",
+     "fetched": "2026-12-14T21:13:04Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -468,10 +468,34 @@
    "up": 0,
    "down_since": null,
    "domain": "digital",
-   "missing": [
-    "ioda"
-   ],
+   "missing": [],
    "indicators": [
+    {
+     "id": "digital.ioda",
+     "hazard": "digital",
+     "label": {
+      "fr": "Pannes Internet détectées en France (24 h)",
+      "en": "Internet outages detected in France (24 h)"
+     },
+     "value": "0",
+     "s": 0.0,
+     "w": 0.8,
+     "source": "ioda",
+     "link": "https://ioda.inetintel.cc.gatech.edu/country/FR",
+     "query": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/summary?entityType=country&entityCode=FR&from=1797196382&until=1797282782",
+     "sha": "68ca4f6f6cc1212e",
+     "rule": {
+      "fr": "Détection indépendante (Georgia Tech). 0 = 0 ; 1 = 0,5 ; 3 = 1.",
+      "en": "Independent detection (Georgia Tech). 0 = 0; 1 = 0.5; 3 = 1."
+     },
+     "official": false,
+     "floor": 0,
+     "fetched": "2026-12-14T21:13:03Z",
+     "pub": null,
+     "kind": "observed",
+     "area": "france",
+     "fam": "ioda"
+    },
     {
      "id": "news.bank",
      "hazard": "digital",
@@ -485,14 +509,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "bcee563974906e37",
+     "sha": "6d42a566e49f6674",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:02Z",
+     "fetched": "2026-12-14T21:13:04Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -532,7 +556,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:02Z",
+     "fetched": "2026-12-14T21:13:03Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -551,14 +575,14 @@
      "source": "news",
      "link": "https://www.cert.ssi.gouv.fr/alerte/",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "bcee563974906e37",
+     "sha": "6d42a566e49f6674",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T20:52:02Z",
+     "fetched": "2026-12-14T21:13:04Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -2216,7 +2240,7 @@
    "ok": true,
    "err": null,
    "n": 2,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2229,7 +2253,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2242,7 +2266,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2268,7 +2292,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2281,7 +2305,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2294,7 +2318,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2307,7 +2331,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2320,7 +2344,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 360,
    "kind": "context",
@@ -2330,11 +2354,11 @@
   "ioda": {
    "name": "Internet outages (IODA, Georgia Tech)",
    "link": "https://ioda.inetintel.cc.gatech.edu/",
-   "ok": false,
-   "err": "TimeoutError: The read operation timed out",
-   "n": 0,
-   "last_ok": "2026-12-14T20:31:38Z",
-   "status": "late",
+   "ok": true,
+   "err": null,
+   "n": 1,
+   "last_ok": "2026-12-14T21:13:02Z",
+   "status": "current",
    "every": 60,
    "kind": "observed",
    "area": "france",
@@ -2346,7 +2370,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 720,
    "kind": "official",
@@ -2372,7 +2396,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2385,7 +2409,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 60,
    "kind": "reported",
@@ -2398,7 +2422,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-14T20:52:01Z",
+   "last_ok": "2026-12-14T21:13:02Z",
    "status": "current",
    "every": 43200,
    "kind": "context",
@@ -2408,9 +2432,87 @@
  },
  "context": {
   "traffic": {
-   "n": 55,
-   "closed": 7,
+   "n": 68,
+   "closed": 20,
    "items": [
+    {
+     "street": "Voie Mazas",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Rampe sortie Pont de Tolbiac Y",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Souterrain Maine",
+     "what": "Travaux de nuit:Totalité du Tunnel Maine Montparnasse",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Quai de la Rapee Y",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Rampe sortie Pont CDG Y",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Quai Henri IV",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Quai Rapee Bercy Y",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Rampe acces Quai de Bercy Y",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Rampe acces Quai de la Rapee Y",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Quai de Bercy Y",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Bercy bretelle 9",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Rampe sortie Pont Bercy Y",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
+    {
+     "street": "Bd Bourdon-Acces Mazas",
+     "what": "Travaux de nuit:VSB EST-PARIS PROVINCE MAZAS-A4",
+     "closed": true,
+     "until": "2026-12-15T05:00:00Z"
+    },
     {
      "street": "Bd Mortier",
      "what": "M.O CPCU  Raccordement réseau/supression branchement Date dé début antérieur : 24/02/2026",
@@ -2512,87 +2614,9 @@
      "what": "Bac CP : 10/08/2026 - 12h14",
      "closed": false,
      "until": "2026-12-18T03:00:00Z"
-    },
-    {
-     "street": "Bd de Clichy",
-     "what": "Chantier privé Emprise sur trottoir Cam police (76501)",
-     "closed": false,
-     "until": "2026-12-18T17:00:00Z"
-    },
-    {
-     "street": "Souterrain Maine",
-     "what": "Souterrain Maine MO Eau de Paris du 47 au 49 av du Maine. circulation restreintre.",
-     "closed": false,
-     "until": "2026-12-18T17:00:00Z"
-    },
-    {
-     "street": "St Martin",
-     "what": "APHP - Av Victoria Réhabilitation de bâtiment",
-     "closed": false,
-     "until": "2026-12-30T23:00:00Z"
-    },
-    {
-     "street": "Quai Voltaire",
-     "what": "Musée d'Orsay - Quai Voltaire Réhabilitation de bâtiment",
-     "closed": false,
-     "until": "2026-12-30T23:00:00Z"
-    },
-    {
-     "street": "Av Victoria",
-     "what": "APHP - Av Victoria Réhabilitation de bâtiment",
-     "closed": false,
-     "until": "2026-12-30T23:00:00Z"
-    },
-    {
-     "street": "Bd de Strasbourg",
-     "what": "Eiffage - 79 Bd de Strasbourg Réhabilitation de bâtiment Maj 02/12 : prolongé au 08/01/2027",
-     "closed": false,
-     "until": "2027-01-08T17:00:00Z"
-    },
-    {
-     "street": "Ech Vincennes 1",
-     "what": "Av Pte Vincennes - Travaux Aménagement du parvis nord-ouest",
-     "closed": false,
-     "until": "2027-02-02T11:59:00Z"
-    },
-    {
-     "street": "Ech Vincennes 3",
-     "what": "Av Pte Vincennes - Travaux Aménagement du parvis nord-ouest",
-     "closed": false,
-     "until": "2027-02-02T11:59:00Z"
-    },
-    {
-     "street": "Ech Vincennes 4",
-     "what": "Av Pte Vincennes - Travaux Aménagement du parvis nord-ouest",
-     "closed": false,
-     "until": "2027-02-02T11:59:00Z"
-    },
-    {
-     "street": "SI Vincennes",
-     "what": "Av Pte Vincennes - Travaux Aménagement du parvis nord-ouest",
-     "closed": false,
-     "until": "2027-02-02T11:59:00Z"
-    },
-    {
-     "street": "Av Pte Vincennes",
-     "what": "Av Pte Vincennes - Travaux Aménagement du parvis nord-ouest",
-     "closed": false,
-     "until": "2027-02-02T11:59:00Z"
-    },
-    {
-     "street": "Ech Vincennes 2",
-     "what": "Av Pte Vincennes - Travaux Aménagement du parvis nord-ouest",
-     "closed": false,
-     "until": "2027-02-02T11:59:00Z"
-    },
-    {
-     "street": "Sts Peres",
-     "what": "M.O Fraicheur de Paris Travaux réseau de froid urbain",
-     "closed": false,
-     "until": "2027-02-25T23:00:00Z"
     }
    ],
-   "fetched": "2026-12-14T20:52:01Z",
+   "fetched": "2026-12-14T21:13:03Z",
    "link": "https://opendata.paris.fr/explore/dataset/circulation_evenement/",
    "sha": "0aecfd52d7422a9d"
   },
@@ -2611,7 +2635,7 @@
      "name": "ici (France Bleu)",
      "link": "https://www.francebleu.fr/rss/a-la-une.xml",
      "ok": true,
-     "n": 44
+     "n": 42
     },
     {
      "id": "20min",
@@ -2642,7 +2666,7 @@
      "n": 20
     }
    ],
-   "fetched": "2026-12-14T20:52:02Z",
+   "fetched": "2026-12-14T21:13:04Z",
    "themes": {
     "transport": {
      "fr": "Transports et mobilisation",
@@ -2685,7 +2709,7 @@
      "en": "Health"
     }
    },
-   "sha": "bcee563974906e37",
+   "sha": "6d42a566e49f6674",
    "rule": {
     "fr": "Titres de moins de 36 h contenant un mot-clé de crise ET une référence à Paris/Île-de-France (ou à la France). Aucune interprétation : le titre est affiché tel que publié, avec le mot déclencheur.",
     "en": "Headlines under 36 h old containing a crisis keyword AND a reference to Paris/Île-de-France (or France). No interpretation: the headline is shown as published, with the trigger word."
