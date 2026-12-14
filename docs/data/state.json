@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:07:33Z",
+ "generated": "2026-12-14T17:27:50Z",
  "repo": "https://github.com/dsleo/semaphore",
  "shadow": false,
  "coverage": {
@@ -25,12 +25,12 @@
    "link": "https://vigieau.gouv.fr",
    "area": "paris",
    "pub": null,
-   "fetched": "2026-12-14T17:07:33Z"
+   "fetched": "2026-12-14T17:27:50Z"
   }
  ],
  "headline": {
   "level": 0,
-  "score": 10,
+  "score": 16,
   "systemic": false,
   "top": []
  },
@@ -86,7 +86,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
+     "fetched": "2026-12-14T17:27:51Z",
      "pub": "2026-12-14T15:00:00+00:00",
      "kind": "official",
      "area": "paris",
@@ -129,7 +129,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
+     "fetched": "2026-12-14T17:27:51Z",
      "pub": "2026-12-13",
      "kind": "official",
      "area": "france",
@@ -142,21 +142,21 @@
       "fr": "Consommation nationale vs prévision",
       "en": "National load vs forecast"
      },
-     "value": "63593 / 63450 MW (100%)",
+     "value": "64759 / 64300 MW (101%)",
      "s": 0.0,
      "w": 0.8,
      "source": "eco2mix",
      "link": "https://www.rte-france.com/eco2mix",
      "query": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-tr/records?limit=1&where=consommation+is+not+null&order_by=date_heure+desc&select=date_heure%2Cconsommation%2Cprevision_j",
-     "sha": "84822632cbdfc953",
+     "sha": "325ea3b8b012c358",
      "rule": {
       "fr": "Écart > 6 % entre consommation réelle et prévue : anomalie ; > 20 % : effondrement ou pic extrême.",
       "en": "Gap > 6 % between actual and forecast load = anomaly; > 20 % = collapse or extreme peak."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
-     "pub": "2026-12-14T16:45:00+00:00",
+     "fetched": "2026-12-14T17:27:51Z",
+     "pub": "2026-12-14T17:00:00+00:00",
      "kind": "observed",
      "area": "france",
      "fam": "rte"
@@ -195,7 +195,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
+     "fetched": "2026-12-14T17:27:51Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -208,20 +208,20 @@
       "fr": "Stations SP95-E10 en rupture (Île-de-France)",
       "en": "SP95-E10 stations out of stock (Île-de-France)"
      },
-     "value": "39 / 777 stations déclarantes (5.0%)",
+     "value": "37 / 775 stations déclarantes (4.8%)",
      "s": 0.0,
      "w": 0.8,
      "source": "fuel",
      "link": "https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/",
      "query": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=0&where=%28code_departement+in+%28%2275%22%2C%2277%22%2C%2278%22%2C%2291%22%2C%2292%22%2C%2293%22%2C%2294%22%2C%2295%22%29%29+and+e10_rupture_type%3D%22temporaire%22+and+e10_rupture_debut+%3E%3D+date%272026-11-30%27",
-     "sha": "c31eb351801554451b8c4715190af45a",
+     "sha": "6a27715b5f3fc13a1afdb13074d37689",
      "rule": {
       "fr": "Normal ≈ 8 %. 15 % = tension (0,5). 25 % = grave (1). Seules les ruptures temporaires déclarées depuis 14 jours comptent (les plus anciennes sont des lignes obsolètes). Mesure des ruptures déclarées par les stations, pas un recensement.",
       "en": "Normal ≈ 8 %. 15 % = tension (0.5). 25 % = severe (1). Only temporary stockouts declared in the last 14 days count (older ones are stale feed rows). Counts stockouts declared by stations, not a census."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:34Z",
+     "fetched": "2026-12-14T17:27:51Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -256,14 +256,14 @@
      "source": "seine",
      "link": "https://www.vigicrues.gouv.fr",
      "query": "https://hubeau.eaufrance.fr/api/v2/hydrometrie/observations_tr?code_entite=F700000103&grandeur_hydro=H&size=100&sort=desc&fields=date_obs,resultat_obs",
-     "sha": "0977ba6e7174c322",
+     "sha": "ec25a46d034ec8d2",
      "rule": {
       "fr": "Niveau 3 m = 0 ; 4 m = 0,4 ; 5 m = 0,8 ; 6 m = 1 (repères de crues 2016/2018 : ≈ 6 m). Montée > 0,3 m/jour compte. Seuils à confirmer avec Vigicrues.",
       "en": "Level 3 m = 0; 4 m = 0.4; 5 m = 0.8; 6 m = 1 (2016/2018 floods ≈ 6 m). Rise > 0.3 m/day counts. Thresholds to confirm with Vigicrues."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:34Z",
+     "fetched": "2026-12-14T17:27:51Z",
      "pub": "2026-12-14T16:40:00Z",
      "kind": "observed",
      "area": "paris",
@@ -306,7 +306,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
+     "fetched": "2026-12-14T17:27:50Z",
      "pub": null,
      "kind": "official",
      "area": "paris",
@@ -316,8 +316,8 @@
   },
   "cyber": {
    "level": 0,
-   "R": 0.0,
-   "H": 0.0,
+   "R": 16.0,
+   "H": 20.0,
    "cand": 0,
    "held": null,
    "capped": false,
@@ -326,6 +326,32 @@
    "domain": "digital",
    "missing": [],
    "indicators": [
+    {
+     "id": "news.cyber",
+     "hazard": "cyber",
+     "label": {
+      "fr": "Cyberattaques en France relayées par la presse (36 h)",
+      "en": "Cyberattacks in France reported by the press (36 h)"
+     },
+     "value": "2 événement(s), 1 média(s) : Numéro de Sécurité sociale, état civil… Les laboratoires Cerballiance alertent leurs patie",
+     "s": 0.5,
+     "w": 0.4,
+     "source": "news",
+     "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-reseau-de-laboratoirescerballiance-indique-avoir-ete-victime-d-une-fuite-de-donnees-a-cause-d-une-faille-de-securite_8328807.html#xtor=RSS-3-[lestitres]",
+     "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
+     "sha": "54810055e5357a02",
+     "rule": {
+      "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
+      "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
+     },
+     "official": false,
+     "floor": 0,
+     "fetched": "2026-12-14T17:27:52Z",
+     "pub": null,
+     "kind": "reported",
+     "area": "france",
+     "fam": "press"
+    },
     {
      "id": "cyber.kev_ransom",
      "hazard": "cyber",
@@ -346,7 +372,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
+     "fetched": "2026-12-14T17:27:50Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -372,7 +398,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
+     "fetched": "2026-12-14T17:27:50Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -398,7 +424,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
+     "fetched": "2026-12-14T17:27:50Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -424,37 +450,11 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:33Z",
+     "fetched": "2026-12-14T17:27:50Z",
      "pub": null,
      "kind": "context",
      "area": "france",
      "fam": "certfr"
-    },
-    {
-     "id": "news.cyber",
-     "hazard": "cyber",
-     "label": {
-      "fr": "Cyberattaques en France relayées par la presse (36 h)",
-      "en": "Cyberattacks in France reported by the press (36 h)"
-     },
-     "value": "0 événement(s), 0 média(s)",
-     "s": 0.0,
-     "w": 0.4,
-     "source": "news",
-     "link": "https://www.cybermalveillance.gouv.fr",
-     "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "d379c7fffbb8e094",
-     "rule": {
-      "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
-      "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-12-14T17:07:35Z",
-     "pub": null,
-     "kind": "reported",
-     "area": "france",
-     "fam": "press"
     }
    ]
   },
@@ -485,14 +485,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "d379c7fffbb8e094",
+     "sha": "54810055e5357a02",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:35Z",
+     "fetched": "2026-12-14T17:27:52Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -502,8 +502,8 @@
   },
   "supply": {
    "level": 0,
-   "R": 0.0,
-   "H": 0.0,
+   "R": 8.0,
+   "H": 10.0,
    "cand": 0,
    "held": null,
    "capped": false,
@@ -512,6 +512,32 @@
    "domain": "supply",
    "missing": [],
    "indicators": [
+    {
+     "id": "news.cold",
+     "hazard": "supply",
+     "label": {
+      "fr": "Cyberattaque contre des chaînes du froid / logistique (presse, 36 h)",
+      "en": "Cyberattack on cold chains / logistics (press, 36 h)"
+     },
+     "value": "1 événement(s), 1 média(s) : L'Union européenne sanctionne l'Iran après les cyberattaques ayant visé des réfrigérateurs",
+     "s": 0.2,
+     "w": 0.5,
+     "source": "news",
+     "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-union-europeenne-sanctionne-l-iran-apres-les-cyberattaques-ayant-vise-des-refrigerateurs-en-france-et-dans-plusieurs-autres-pays_8328717.html#xtor=RSS-3-[lestitres]",
+     "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
+     "sha": "54810055e5357a02",
+     "rule": {
+      "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
+      "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
+     },
+     "official": false,
+     "floor": 0,
+     "fetched": "2026-12-14T17:27:52Z",
+     "pub": null,
+     "kind": "reported",
+     "area": "france",
+     "fam": "press"
+    },
     {
      "id": "supply.ransom_fr",
      "hazard": "supply",
@@ -525,44 +551,18 @@
      "source": "ransomlook",
      "link": "https://www.ransomlook.io",
      "query": "https://www.ransomlook.io/api/recent",
-     "sha": "966e438e7142adaa",
+     "sha": "ea9df656997267d4",
      "rule": {
       "fr": "Heuristique : domaine en .fr + mot-clé secteur. Les effets en rayon arrivent en 2-5 jours. 1 = 0,3 ; 3 = 0,6.",
       "en": "Heuristic: .fr domain + sector keyword. Shelf effects follow in 2-5 days. 1 = 0.3; 3 = 0.6."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-14T17:07:34Z",
+     "fetched": "2026-12-14T17:27:51Z",
      "pub": null,
      "kind": "context",
      "area": "world",
      "fam": "ransomlook"
-    },
-    {
-     "id": "news.cold",
-     "hazard": "supply",
-     "label": {
-      "fr": "Cyberattaque contre des chaînes du froid / logistique (presse, 36 h)",
-      "en": "Cyberattack on cold chains / logistics (press, 36 h)"
-     },
-     "value": "0 événement(s), 0 média(s)",
-     "s": 0.0,
-     "w": 0.5,
-     "source": "news",
-     "link": "https://www.cert.ssi.gouv.fr/alerte/",
-     "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "d379c7fffbb8e094",
-     "rule": {
-      "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
-      "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-12-14T17:07:35Z",
-     "pub": null,
-     "kind": "reported",
-     "area": "france",
-     "fam": "press"
     }
    ]
   },
@@ -1219,9 +1219,9 @@
   },
   "digital": {
    "trend": "stable",
-   "diff": -3.5,
+   "diff": -0.3,
    "calm": 30,
-   "z": -0.5,
+   "z": 0.1,
    "unusual": false,
    "n": 30,
    "base": 27,
@@ -1403,7 +1403,7 @@
     ],
     [
      "2026-12-14",
-     6.4,
+     16.0,
      0,
      "live"
     ]
@@ -2002,9 +2002,9 @@
   },
   "all": {
    "trend": "stable",
-   "diff": -1.2,
+   "diff": 0.6,
    "calm": 14,
-   "z": -0.7,
+   "z": -0.4,
    "unusual": false,
    "n": 30,
    "base": 27,
@@ -2186,7 +2186,7 @@
     ],
     [
      "2026-12-14",
-     10.5,
+     16.0,
      0,
      "live"
     ]
@@ -2216,7 +2216,7 @@
    "ok": true,
    "err": null,
    "n": 2,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2229,7 +2229,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2242,7 +2242,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2268,7 +2268,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2281,7 +2281,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2294,7 +2294,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2307,7 +2307,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2320,7 +2320,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 360,
    "kind": "context",
@@ -2346,7 +2346,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 720,
    "kind": "official",
@@ -2372,7 +2372,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2385,7 +2385,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 60,
    "kind": "reported",
@@ -2398,7 +2398,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-14T17:07:33Z",
+   "last_ok": "2026-12-14T17:27:50Z",
    "status": "current",
    "every": 43200,
    "kind": "context",
@@ -2592,7 +2592,7 @@
      "until": "2027-02-25T23:00:00Z"
     }
    ],
-   "fetched": "2026-12-14T17:07:33Z",
+   "fetched": "2026-12-14T17:27:51Z",
    "link": "https://opendata.paris.fr/explore/dataset/circulation_evenement/",
    "sha": "f235214895b52529"
   },
@@ -2606,6 +2606,24 @@
      "theme": "transport",
      "scope": "paris",
      "kw": "métro"
+    },
+    {
+     "title": "Numéro de Sécurité sociale, état civil… Les laboratoires Cerballiance alertent leurs patients après le piratage de leurs données",
+     "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-reseau-de-laboratoirescerballiance-indique-avoir-ete-victime-d-une-fuite-de-donnees-a-cause-d-une-faille-de-securite_8328807.html#xtor=RSS-3-[lestitres]",
+     "source": "franceinfo",
+     "published": "2026-12-14T13:34:36Z",
+     "theme": "digital",
+     "scope": "france",
+     "kw": "piratage"
+    },
+    {
+     "title": "L'Union européenne sanctionne l'Iran après les cyberattaques ayant visé des réfrigérateurs en France et dans plusieurs autres pays",
+     "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-union-europeenne-sanctionne-l-iran-apres-les-cyberattaques-ayant-vise-des-refrigerateurs-en-france-et-dans-plusieurs-autres-pays_8328717.html#xtor=RSS-3-[lestitres]",
+     "source": "franceinfo",
+     "published": "2026-12-14T12:43:08Z",
+     "theme": "digital",
+     "scope": "france",
+     "kw": "cyberattaque"
     }
    ],
    "feeds": [
@@ -2614,7 +2632,7 @@
      "name": "franceinfo",
      "link": "https://www.francetvinfo.fr/titres.rss",
      "ok": true,
-     "n": 28
+     "n": 29
     },
     {
      "id": "ici",
@@ -2652,7 +2670,7 @@
      "n": 20
     }
    ],
-   "fetched": "2026-12-14T17:07:35Z",
+   "fetched": "2026-12-14T17:27:52Z",
    "themes": {
     "transport": {
      "fr": "Transports et mobilisation",
@@ -2695,7 +2713,7 @@
      "en": "Health"
     }
    },
-   "sha": "d379c7fffbb8e094",
+   "sha": "54810055e5357a02",
    "rule": {
     "fr": "Titres de moins de 36 h contenant un mot-clé de crise ET une référence à Paris/Île-de-France (ou à la France). Aucune interprétation : le titre est affiché tel que publié, avec le mot déclencheur.",
     "en": "Headlines under 36 h old containing a crisis keyword AND a reference to Paris/Île-de-France (or France). No interpretation: the headline is shown as published, with the trigger word."
