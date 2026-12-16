@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-16T22:00:44Z",
+ "generated": "2026-12-16T22:02:43Z",
  "repo": "https://github.com/dsleo/semaphore",
  "shadow": false,
  "coverage": {
-  "ok": 13,
-  "late": 2,
+  "ok": 12,
+  "late": 3,
   "down": 0,
   "total": 15
  },
@@ -25,7 +25,7 @@
    "link": "https://vigieau.gouv.fr",
    "area": "paris",
    "pub": null,
-   "fetched": "2026-12-16T22:00:45Z"
+   "fetched": "2026-12-16T22:02:44Z"
   }
  ],
  "headline": {
@@ -36,44 +36,18 @@
  },
  "hazards": {
   "heat": {
-   "level": 0,
-   "R": 0.0,
-   "H": 0.0,
-   "cand": 0,
+   "level": null,
+   "R": null,
+   "H": null,
+   "cand": null,
    "held": null,
-   "capped": false,
    "up": 0,
    "down_since": null,
    "domain": "weather",
-   "missing": [],
-   "indicators": [
-    {
-     "id": "heat.forecast",
-     "hazard": "heat",
-     "label": {
-      "fr": "Chaleur prévue (7 jours)",
-      "en": "Forecast heat (7 days)"
-     },
-     "value": "Tmax max 13 °C · Tmin max 9 °C · 3 j. depuis 2026-12-16: 10.4/7.4 °C",
-     "s": 0.0,
-     "w": 0.7,
-     "source": "weather",
-     "link": "https://open-meteo.com/",
-     "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "ec22e2d796a8dac7",
-     "rule": {
-      "fr": "Seuil canicule Paris : moyenne 3 j. Tmax ≥ 31 °C et Tmin ≥ 21 °C (= 1). Un jour ≥ 40 °C = 1.",
-      "en": "Paris heatwave criterion: 3-day mean Tmax ≥ 31 °C and Tmin ≥ 21 °C (= 1). A day ≥ 40 °C = 1."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-12-16T22:00:44Z",
-     "pub": null,
-     "kind": "forecast",
-     "area": "paris",
-     "fam": "heat"
-    }
-   ]
+   "missing": [
+    "weather"
+   ],
+   "indicators": []
   },
   "weather": {
    "level": 0,
@@ -85,86 +59,10 @@
    "up": 0,
    "down_since": null,
    "domain": "weather",
-   "missing": [],
+   "missing": [
+    "weather"
+   ],
    "indicators": [
-    {
-     "id": "weather.cold",
-     "hazard": "weather",
-     "label": {
-      "fr": "Froid prévu (3 jours)",
-      "en": "Forecast cold (3 days)"
-     },
-     "value": "Tmin 7 °C",
-     "s": 0.0,
-     "w": 0.7,
-     "source": "weather",
-     "link": "https://open-meteo.com/",
-     "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "ec22e2d796a8dac7",
-     "rule": {
-      "fr": "0 °C = 0 ; −3 °C = 0,4 ; −8 °C = 1.",
-      "en": "0 °C = 0; −3 °C = 0.4; −8 °C = 1."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-12-16T22:00:44Z",
-     "pub": null,
-     "kind": "forecast",
-     "area": "paris",
-     "fam": "weather"
-    },
-    {
-     "id": "weather.wind",
-     "hazard": "weather",
-     "label": {
-      "fr": "Rafales prévues (3 jours)",
-      "en": "Forecast gusts (3 days)"
-     },
-     "value": "33 km/h",
-     "s": 0.0,
-     "w": 0.7,
-     "source": "weather",
-     "link": "https://open-meteo.com/",
-     "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "ec22e2d796a8dac7",
-     "rule": {
-      "fr": "60 km/h = 0 ; 80 = 0,4 ; 110 = 1.",
-      "en": "60 km/h = 0; 80 = 0.4; 110 = 1."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-12-16T22:00:44Z",
-     "pub": null,
-     "kind": "forecast",
-     "area": "paris",
-     "fam": "weather"
-    },
-    {
-     "id": "weather.rain",
-     "hazard": "weather",
-     "label": {
-      "fr": "Pluie prévue en 24 h (3 jours)",
-      "en": "Forecast 24 h rain (3 days)"
-     },
-     "value": "2 mm",
-     "s": 0.0,
-     "w": 0.7,
-     "source": "weather",
-     "link": "https://open-meteo.com/",
-     "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "ec22e2d796a8dac7",
-     "rule": {
-      "fr": "20 mm = 0 ; 40 = 0,5 ; 60 = 1 (risque d'inondation rapide).",
-      "en": "20 mm = 0; 40 = 0.5; 60 = 1 (flash-flood risk)."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-12-16T22:00:44Z",
-     "pub": null,
-     "kind": "forecast",
-     "area": "paris",
-     "fam": "weather"
-    },
     {
      "id": "vigilance.weather",
      "hazard": "weather",
@@ -188,7 +86,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:44Z",
      "pub": "2026-12-16T15:00:00+00:00",
      "kind": "official",
      "area": "paris",
@@ -231,7 +129,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:44Z",
      "pub": "2026-12-15",
      "kind": "official",
      "area": "france",
@@ -257,7 +155,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:44Z",
      "pub": "2026-12-16T21:45:00+00:00",
      "kind": "observed",
      "area": "france",
@@ -284,20 +182,20 @@
       "fr": "Stations Diesel en rupture (Île-de-France)",
       "en": "Diesel stations out of stock (Île-de-France)"
      },
-     "value": "8 / 827 stations déclarantes (1.0%)",
+     "value": "8 / 828 stations déclarantes (1.0%)",
      "s": 0.0,
      "w": 0.8,
      "source": "fuel",
      "link": "https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/",
      "query": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=0&where=%28code_departement+in+%28%2275%22%2C%2277%22%2C%2278%22%2C%2291%22%2C%2292%22%2C%2293%22%2C%2294%22%2C%2295%22%29%29+and+gazole_rupture_type%3D%22temporaire%22+and+gazole_rupture_debut+%3E%3D+date%272026-12-02%27",
-     "sha": "d99f478131a535d23ec4bb7df81b7899",
+     "sha": "8fba7a4df16a79633ec4bb7df81b7899",
      "rule": {
       "fr": "Normal ≈ 8 %. 15 % = tension (0,5). 25 % = grave (1). Seules les ruptures temporaires déclarées depuis 14 jours comptent (les plus anciennes sont des lignes obsolètes). Mesure des ruptures déclarées par les stations, pas un recensement.",
       "en": "Normal ≈ 8 %. 15 % = tension (0.5). 25 % = severe (1). Only temporary stockouts declared in the last 14 days count (older ones are stale feed rows). Counts stockouts declared by stations, not a census."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:44Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -323,7 +221,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:46Z",
+     "fetched": "2026-12-16T22:02:45Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -333,8 +231,8 @@
   },
   "flood": {
    "level": 0,
-   "R": 0.0,
-   "H": 0.0,
+   "R": 0.2,
+   "H": 0.2,
    "cand": 0,
    "held": null,
    "capped": false,
@@ -342,35 +240,32 @@
    "down_since": null,
    "domain": "weather",
    "missing": [
-    "seine"
+    "vigicrues"
    ],
    "indicators": [
     {
-     "id": "flood.vigicrues",
+     "id": "flood.seine",
      "hazard": "flood",
      "label": {
-      "fr": "Vigilance crues Vigicrues : Seine à Paris",
-      "en": "Vigicrues flood vigilance: Seine in Paris"
+      "fr": "Seine à Paris-Austerlitz",
+      "en": "Seine at Paris-Austerlitz"
      },
-     "value": {
-      "fr": "vert",
-      "en": "green"
-     },
-     "s": 0.0,
-     "w": 1.0,
-     "source": "vigicrues",
-     "link": "https://www.vigicrues.gouv.fr/",
-     "query": "https://www.vigicrues.gouv.fr/services/InfoVigiCru.geojson",
-     "sha": "4fd1a0e42a40d1fc",
+     "value": "1.01 m · +0.31 m/jour",
+     "s": 0.004,
+     "w": 0.6,
+     "source": "seine",
+     "link": "https://www.vigicrues.gouv.fr",
+     "query": "https://hubeau.eaufrance.fr/api/v2/hydrometrie/observations_tr?code_entite=F700000103&grandeur_hydro=H&size=100&sort=desc&fields=date_obs,resultat_obs",
+     "sha": "ef9bcb524112cc9c",
      "rule": {
-      "fr": "Vert 0 ; jaune 0,25 ; orange 0,6 (plancher « Préparez-vous ») ; rouge 1 (plancher « Agissez »). Vigilance officielle du service de prévision des crues.",
-      "en": "Green 0; yellow 0.25; orange 0.6 (floor “Prepare”); red 1 (floor “Act”). Official flood-forecasting service vigilance."
+      "fr": "Niveau 3 m = 0 ; 4 m = 0,4 ; 5 m = 0,8 ; 6 m = 1 (repères de crues 2016/2018 : ≈ 6 m). Montée > 0,3 m/jour compte. Seuils à confirmer avec Vigicrues.",
+      "en": "Level 3 m = 0; 4 m = 0.4; 5 m = 0.8; 6 m = 1 (2016/2018 floods ≈ 6 m). Rise > 0.3 m/day counts. Thresholds to confirm with Vigicrues."
      },
-     "official": true,
+     "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:47Z",
-     "pub": null,
-     "kind": "official",
+     "fetched": "2026-12-16T22:02:53Z",
+     "pub": "2026-12-16T21:40:00Z",
+     "kind": "observed",
      "area": "paris",
      "fam": "flood"
     }
@@ -411,7 +306,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:44Z",
      "pub": null,
      "kind": "official",
      "area": "paris",
@@ -451,7 +346,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:43Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -477,7 +372,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:43Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -503,7 +398,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:43Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -529,7 +424,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:45Z",
+     "fetched": "2026-12-16T22:02:44Z",
      "pub": null,
      "kind": "context",
      "area": "france",
@@ -548,14 +443,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "46081b1f6f95f51a",
+     "sha": "b34530ee5699f615",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:48Z",
+     "fetched": "2026-12-16T22:02:46Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -590,14 +485,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "46081b1f6f95f51a",
+     "sha": "b34530ee5699f615",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:48Z",
+     "fetched": "2026-12-16T22:02:46Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -637,7 +532,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:46Z",
+     "fetched": "2026-12-16T22:02:45Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -656,14 +551,14 @@
      "source": "news",
      "link": "https://www.cert.ssi.gouv.fr/alerte/",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "46081b1f6f95f51a",
+     "sha": "b34530ee5699f615",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-16T22:00:48Z",
+     "fetched": "2026-12-16T22:02:46Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -2321,7 +2216,7 @@
    "ok": true,
    "err": null,
    "n": 2,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2334,7 +2229,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2347,7 +2242,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2357,11 +2252,11 @@
   "weather": {
    "name": "Forecast (Open-Meteo)",
    "link": "https://open-meteo.com/",
-   "ok": true,
-   "err": null,
-   "n": 4,
+   "ok": false,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests",
+   "n": 0,
    "last_ok": "2026-12-16T22:00:44Z",
-   "status": "current",
+   "status": "late",
    "every": 360,
    "kind": "forecast",
    "area": "paris",
@@ -2370,11 +2265,11 @@
   "seine": {
    "name": "Seine level (Hub'Eau)",
    "link": "https://hubeau.eaufrance.fr/",
-   "ok": false,
-   "err": "ConnectionResetError: [Errno 104] Connection reset by peer",
-   "n": 0,
-   "last_ok": "2026-12-16T21:45:20Z",
-   "status": "late",
+   "ok": true,
+   "err": null,
+   "n": 1,
+   "last_ok": "2026-12-16T22:02:43Z",
+   "status": "current",
    "every": 60,
    "kind": "observed",
    "area": "paris",
@@ -2386,7 +2281,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2399,7 +2294,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2412,7 +2307,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2425,7 +2320,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 360,
    "kind": "context",
@@ -2451,7 +2346,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 720,
    "kind": "official",
@@ -2461,11 +2356,11 @@
   "vigicrues": {
    "name": "Vigicrues flood vigilance (official)",
    "link": "https://www.vigicrues.gouv.fr/",
-   "ok": true,
-   "err": null,
-   "n": 1,
+   "ok": false,
+   "err": "URLError: <urlopen error timed out>",
+   "n": 0,
    "last_ok": "2026-12-16T22:00:44Z",
-   "status": "current",
+   "status": "late",
    "every": 360,
    "kind": "official",
    "area": "paris",
@@ -2477,7 +2372,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2490,7 +2385,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 60,
    "kind": "reported",
@@ -2503,7 +2398,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-16T22:00:44Z",
+   "last_ok": "2026-12-16T22:02:43Z",
    "status": "current",
    "every": 43200,
    "kind": "context",
@@ -2697,7 +2592,7 @@
      "until": "2026-12-17T05:00:00Z"
     }
    ],
-   "fetched": "2026-12-16T22:00:45Z",
+   "fetched": "2026-12-16T22:02:44Z",
    "link": "https://opendata.paris.fr/explore/dataset/circulation_evenement/",
    "sha": "bd3be382e91cf37a"
   },
@@ -2747,7 +2642,7 @@
      "n": 20
     }
    ],
-   "fetched": "2026-12-16T22:00:48Z",
+   "fetched": "2026-12-16T22:02:46Z",
    "themes": {
     "transport": {
      "fr": "Transports et mobilisation",
@@ -2790,7 +2685,7 @@
      "en": "Health"
     }
    },
-   "sha": "46081b1f6f95f51a",
+   "sha": "b34530ee5699f615",
    "rule": {
     "fr": "Titres de moins de 36 h contenant un mot-clé de crise ET une référence à Paris/Île-de-France (ou à la France). Aucune interprétation : le titre est affiché tel que publié, avec le mot déclencheur.",
     "en": "Headlines under 36 h old containing a crisis keyword AND a reference to Paris/Île-de-France (or France). No interpretation: the headline is shown as published, with the trigger word."
