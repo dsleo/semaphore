@@ -30,5 +30,28 @@
     "value": "79 / 769 stations déclarantes (10.3%)"
    }
   ]
+ },
+ {
+  "ts": "2026-12-24T04:27:20Z",
+  "hazard": "digital",
+  "from": 0,
+  "to": 1,
+  "R": 36.8,
+  "why": [
+   {
+    "label": {
+     "fr": "Pannes Internet détectées en France (24 h)",
+     "en": "Internet outages detected in France (24 h)"
+    },
+    "value": "1"
+   },
+   {
+    "label": {
+     "fr": "Cyberattaque contre banques / paiements (presse, 36 h)",
+     "en": "Cyberattack on banks / payments (press, 36 h)"
+    },
+    "value": "1 événement(s), 1 média(s) : «En cas de problème, c’est le moyen de paiement le plus fiable» : qui sont ces Français qu"
+   }
+  ]
  }
 ]
