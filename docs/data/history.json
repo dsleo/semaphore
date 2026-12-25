@@ -53,5 +53,21 @@
     "value": "1 événement(s), 1 média(s) : «En cas de problème, c’est le moyen de paiement le plus fiable» : qui sont ces Français qu"
    }
   ]
+ },
+ {
+  "ts": "2026-12-25T10:56:56Z",
+  "hazard": "digital",
+  "from": 1,
+  "to": 0,
+  "R": 8.0,
+  "why": [
+   {
+    "label": {
+     "fr": "Cyberattaque contre banques / paiements (presse, 36 h)",
+     "en": "Cyberattack on banks / payments (press, 36 h)"
+    },
+    "value": "1 événement(s), 1 média(s) : Cyberattaque : « Je suis convaincue que le risque est réel »… Pourquoi certains gardent de"
+   }
+  ]
  }
 ]
