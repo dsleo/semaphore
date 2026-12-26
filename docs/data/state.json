@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:06:14Z",
+ "generated": "2026-12-26T08:47:01Z",
  "repo": "https://github.com/dsleo/semaphore",
  "shadow": false,
  "coverage": {
@@ -25,12 +25,12 @@
    "link": "https://vigieau.gouv.fr",
    "area": "paris",
    "pub": null,
-   "fetched": "2026-12-26T08:06:15Z"
+   "fetched": "2026-12-26T08:47:02Z"
   }
  ],
  "headline": {
   "level": 0,
-  "score": 22,
+  "score": 16,
   "systemic": false,
   "top": []
  },
@@ -100,7 +100,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:15Z",
+     "fetched": "2026-12-26T08:47:02Z",
      "pub": "2026-12-25",
      "kind": "official",
      "area": "france",
@@ -113,21 +113,21 @@
       "fr": "Consommation nationale vs prévision",
       "en": "National load vs forecast"
      },
-     "value": "51297 / 51900 MW (99%)",
+     "value": "52994 / 53000 MW (100%)",
      "s": 0.0,
      "w": 0.8,
      "source": "eco2mix",
      "link": "https://www.rte-france.com/eco2mix",
      "query": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-tr/records?limit=1&where=consommation+is+not+null&order_by=date_heure+desc&select=date_heure%2Cconsommation%2Cprevision_j",
-     "sha": "4f4b9f772a2d58ce",
+     "sha": "3acd02f9783e76ac",
      "rule": {
       "fr": "Écart > 6 % entre consommation réelle et prévue : anomalie ; > 20 % : effondrement ou pic extrême.",
       "en": "Gap > 6 % between actual and forecast load = anomaly; > 20 % = collapse or extreme peak."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:15Z",
-     "pub": "2026-12-26T07:45:00+00:00",
+     "fetched": "2026-12-26T08:47:02Z",
+     "pub": "2026-12-26T08:30:00+00:00",
      "kind": "observed",
      "area": "france",
      "fam": "rte"
@@ -153,20 +153,20 @@
       "fr": "Stations Diesel en rupture (Île-de-France)",
       "en": "Diesel stations out of stock (Île-de-France)"
      },
-     "value": "16 / 832 stations déclarantes (1.9%)",
+     "value": "13 / 831 stations déclarantes (1.6%)",
      "s": 0.0,
      "w": 0.8,
      "source": "fuel",
      "link": "https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/",
      "query": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=0&where=%28code_departement+in+%28%2275%22%2C%2277%22%2C%2278%22%2C%2291%22%2C%2292%22%2C%2293%22%2C%2294%22%2C%2295%22%29%29+and+gazole_rupture_type%3D%22temporaire%22+and+gazole_rupture_debut+%3E%3D+date%272026-12-12%27",
-     "sha": "b19b529d546ce2a411dbfa5662399838",
+     "sha": "f97aa70c99c9611a81f2c9019ec76f4f",
      "rule": {
       "fr": "Normal ≈ 8 %. 15 % = tension (0,5). 25 % = grave (1). Seules les ruptures temporaires déclarées depuis 14 jours comptent (les plus anciennes sont des lignes obsolètes). Mesure des ruptures déclarées par les stations, pas un recensement.",
       "en": "Normal ≈ 8 %. 15 % = tension (0.5). 25 % = severe (1). Only temporary stockouts declared in the last 14 days count (older ones are stale feed rows). Counts stockouts declared by stations, not a census."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:15Z",
+     "fetched": "2026-12-26T08:47:03Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -192,7 +192,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:16Z",
+     "fetched": "2026-12-26T08:47:03Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -222,21 +222,21 @@
       "fr": "Seine à Paris-Austerlitz",
       "en": "Seine at Paris-Austerlitz"
      },
-     "value": "1.01 m · -0.15 m/jour",
+     "value": "1.00 m · -0.15 m/jour",
      "s": 0.0,
      "w": 0.6,
      "source": "seine",
      "link": "https://www.vigicrues.gouv.fr",
      "query": "https://hubeau.eaufrance.fr/api/v2/hydrometrie/observations_tr?code_entite=F700000103&grandeur_hydro=H&size=100&sort=desc&fields=date_obs,resultat_obs",
-     "sha": "382436f1da8b3cb8",
+     "sha": "5ba7d1237b0f122f",
      "rule": {
       "fr": "Niveau 3 m = 0 ; 4 m = 0,4 ; 5 m = 0,8 ; 6 m = 1 (repères de crues 2016/2018 : ≈ 6 m). Montée > 0,3 m/jour compte. Seuils à confirmer avec Vigicrues.",
       "en": "Level 3 m = 0; 4 m = 0.4; 5 m = 0.8; 6 m = 1 (2016/2018 floods ≈ 6 m). Rise > 0.3 m/day counts. Thresholds to confirm with Vigicrues."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:15Z",
-     "pub": "2026-12-26T07:40:00Z",
+     "fetched": "2026-12-26T08:47:03Z",
+     "pub": "2026-12-26T08:20:00Z",
      "kind": "observed",
      "area": "paris",
      "fam": "flood"
@@ -278,7 +278,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:15Z",
+     "fetched": "2026-12-26T08:47:02Z",
      "pub": null,
      "kind": "official",
      "area": "paris",
@@ -288,8 +288,8 @@
   },
   "cyber": {
    "level": 0,
-   "R": 22.4,
-   "H": 28.0,
+   "R": 16.0,
+   "H": 20.0,
    "cand": 0,
    "held": null,
    "capped": false,
@@ -305,20 +305,20 @@
       "fr": "Cyberattaques en France relayées par la presse (36 h)",
       "en": "Cyberattacks in France reported by the press (36 h)"
      },
-     "value": "3 événement(s), 3 média(s) : Fuite de données personnelles : les bons réflexes à adopter après une cyberattaque",
-     "s": 0.7,
+     "value": "2 événement(s), 2 média(s) : Fuite de données personnelles : les bons réflexes à adopter après une cyberattaque",
+     "s": 0.5,
      "w": 0.4,
      "source": "news",
      "link": "https://www.ici.fr/infos/societe/fuite-de-donnees-personnelles-les-bons-reflexes-a-adopter-apres-une-cyberattaque-1143291?at_medium=lien_RSS&at_locale=56",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "36ea69ef10fc563e",
+     "sha": "be71eb19d01964fa",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:16Z",
+     "fetched": "2026-12-26T08:47:04Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -344,7 +344,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:15Z",
+     "fetched": "2026-12-26T08:47:02Z",
      "pub": null,
      "kind": "context",
      "area": "france",
@@ -370,7 +370,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:14Z",
+     "fetched": "2026-12-26T08:47:02Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -396,7 +396,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:14Z",
+     "fetched": "2026-12-26T08:47:02Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -422,7 +422,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:14Z",
+     "fetched": "2026-12-26T08:47:02Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -432,8 +432,8 @@
   },
   "digital": {
    "level": 0,
-   "R": 8.0,
-   "H": 10.0,
+   "R": 0.0,
+   "H": 0.0,
    "cand": 0,
    "held": null,
    "capped": false,
@@ -442,32 +442,6 @@
    "domain": "digital",
    "missing": [],
    "indicators": [
-    {
-     "id": "news.bank",
-     "hazard": "digital",
-     "label": {
-      "fr": "Cyberattaque contre banques / paiements (presse, 36 h)",
-      "en": "Cyberattack on banks / payments (press, 36 h)"
-     },
-     "value": "1 événement(s), 1 média(s) : Cyberattaque : « Je suis convaincue que le risque est réel »… Pourquoi certains gardent de",
-     "s": 0.2,
-     "w": 0.5,
-     "source": "news",
-     "link": "https://www.20minutes.fr/societe/4271845-20261225-cyberattaque-convaincue-risque-reel-pourquoi-certains-gardent-argent-liquide-chez?at_medium=display&at_campaign=149",
-     "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "36ea69ef10fc563e",
-     "rule": {
-      "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
-      "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
-     },
-     "official": false,
-     "floor": 0,
-     "fetched": "2026-12-26T08:06:16Z",
-     "pub": null,
-     "kind": "reported",
-     "area": "france",
-     "fam": "press"
-    },
     {
      "id": "digital.ioda",
      "hazard": "digital",
@@ -480,19 +454,45 @@
      "w": 0.8,
      "source": "ioda",
      "link": "https://ioda.inetintel.cc.gatech.edu/country/FR",
-     "query": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/summary?entityType=country&entityCode=FR&from=1798185975&until=1798272375",
-     "sha": "a7102dee63d7ccfa",
+     "query": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/summary?entityType=country&entityCode=FR&from=1798188422&until=1798274822",
+     "sha": "4316e5cea8671831",
      "rule": {
       "fr": "Détection indépendante (Georgia Tech). 0 = 0 ; 1 = 0,5 ; 3 = 1.",
       "en": "Independent detection (Georgia Tech). 0 = 0; 1 = 0.5; 3 = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:15Z",
+     "fetched": "2026-12-26T08:47:02Z",
      "pub": null,
      "kind": "observed",
      "area": "france",
      "fam": "ioda"
+    },
+    {
+     "id": "news.bank",
+     "hazard": "digital",
+     "label": {
+      "fr": "Cyberattaque contre banques / paiements (presse, 36 h)",
+      "en": "Cyberattack on banks / payments (press, 36 h)"
+     },
+     "value": "0 événement(s), 0 média(s)",
+     "s": 0.0,
+     "w": 0.5,
+     "source": "news",
+     "link": "https://www.cybermalveillance.gouv.fr",
+     "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
+     "sha": "be71eb19d01964fa",
+     "rule": {
+      "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
+      "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
+     },
+     "official": false,
+     "floor": 0,
+     "fetched": "2026-12-26T08:47:04Z",
+     "pub": null,
+     "kind": "reported",
+     "area": "france",
+     "fam": "press"
     }
    ]
   },
@@ -521,14 +521,14 @@
      "source": "ransomlook",
      "link": "https://www.ransomlook.io",
      "query": "https://www.ransomlook.io/api/recent",
-     "sha": "6125e8ab2840db68",
+     "sha": "8a9a6e7d26243672",
      "rule": {
       "fr": "Heuristique : domaine en .fr + mot-clé secteur. Les effets en rayon arrivent en 2-5 jours. 1 = 0,3 ; 3 = 0,6.",
       "en": "Heuristic: .fr domain + sector keyword. Shelf effects follow in 2-5 days. 1 = 0.3; 3 = 0.6."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:16Z",
+     "fetched": "2026-12-26T08:47:03Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -547,14 +547,14 @@
      "source": "news",
      "link": "https://www.cert.ssi.gouv.fr/alerte/",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "36ea69ef10fc563e",
+     "sha": "be71eb19d01964fa",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-26T08:06:16Z",
+     "fetched": "2026-12-26T08:47:04Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -2212,7 +2212,7 @@
    "ok": true,
    "err": null,
    "n": 2,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2225,7 +2225,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2238,7 +2238,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2264,7 +2264,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2277,7 +2277,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2290,7 +2290,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2303,7 +2303,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2316,7 +2316,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 360,
    "kind": "context",
@@ -2329,7 +2329,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2368,7 +2368,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2381,7 +2381,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 60,
    "kind": "reported",
@@ -2394,7 +2394,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-26T08:06:14Z",
+   "last_ok": "2026-12-26T08:47:01Z",
    "status": "current",
    "every": 43200,
    "kind": "context",
@@ -2588,9 +2588,9 @@
      "until": "2027-10-29T17:00:00Z"
     }
    ],
-   "fetched": "2026-12-26T08:06:15Z",
+   "fetched": "2026-12-26T08:47:02Z",
    "link": "https://opendata.paris.fr/explore/dataset/circulation_evenement/",
-   "sha": "af566fa11331503f"
+   "sha": "62d1a2838a6dac22"
   },
   "news": {
    "items": [
@@ -2599,15 +2599,6 @@
      "link": "https://www.ici.fr/infos/societe/fuite-de-donnees-personnelles-les-bons-reflexes-a-adopter-apres-une-cyberattaque-1143291?at_medium=lien_RSS&at_locale=56",
      "source": "ici (France Bleu)",
      "published": "2026-12-25T19:06:59Z",
-     "theme": "digital",
-     "scope": "france",
-     "kw": "cyberattaque"
-    },
-    {
-     "title": "Cyberattaque : « Je suis convaincue que le risque est réel »… Pourquoi certains gardent de l’argent liquide chez eux",
-     "link": "https://www.20minutes.fr/societe/4271845-20261225-cyberattaque-convaincue-risque-reel-pourquoi-certains-gardent-argent-liquide-chez?at_medium=display&at_campaign=149",
-     "source": "20 Minutes",
-     "published": "2026-12-25T09:02:37Z",
      "theme": "digital",
      "scope": "france",
      "kw": "cyberattaque"
@@ -2666,7 +2657,7 @@
      "n": 20
     }
    ],
-   "fetched": "2026-12-26T08:06:16Z",
+   "fetched": "2026-12-26T08:47:04Z",
    "themes": {
     "transport": {
      "fr": "Transports et mobilisation",
@@ -2709,7 +2700,7 @@
      "en": "Health"
     }
    },
-   "sha": "36ea69ef10fc563e",
+   "sha": "be71eb19d01964fa",
    "rule": {
     "fr": "Titres de moins de 36 h contenant un mot-clé de crise ET une référence à Paris/Île-de-France (ou à la France). Aucune interprétation : le titre est affiché tel que publié, avec le mot déclencheur.",
     "en": "Headlines under 36 h old containing a crisis keyword AND a reference to Paris/Île-de-France (or France). No interpretation: the headline is shown as published, with the trigger word."
