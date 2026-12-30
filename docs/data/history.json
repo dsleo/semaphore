@@ -69,5 +69,21 @@
     "value": "1 événement(s), 1 média(s) : Cyberattaque : « Je suis convaincue que le risque est réel »… Pourquoi certains gardent de"
    }
   ]
+ },
+ {
+  "ts": "2026-12-30T05:45:51Z",
+  "hazard": "weather",
+  "from": 0,
+  "to": 1,
+  "R": 28.3,
+  "why": [
+   {
+    "label": {
+     "fr": "Rafales prévues (3 jours)",
+     "en": "Forecast gusts (3 days)"
+    },
+    "value": "89 km/h"
+   }
+  ]
  }
 ]
