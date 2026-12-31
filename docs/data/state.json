@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-31T16:56:36Z",
+ "generated": "2026-12-31T16:58:01Z",
  "repo": "https://github.com/dsleo/semaphore",
  "shadow": false,
  "coverage": {
-  "ok": 14,
-  "late": 0,
+  "ok": 13,
+  "late": 1,
   "down": 1,
   "total": 15
  },
@@ -25,7 +25,7 @@
    "link": "https://vigieau.gouv.fr",
    "area": "paris",
    "pub": null,
-   "fetched": "2026-12-31T16:56:37Z"
+   "fetched": "2026-12-31T16:58:02Z"
   }
  ],
  "headline": {
@@ -64,14 +64,14 @@
      "source": "weather",
      "link": "https://open-meteo.com/",
      "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "fb35a24fd3ba892a",
+     "sha": "224a3e248c5d1186",
      "rule": {
       "fr": "Seuil canicule Paris : moyenne 3 j. Tmax ≥ 31 °C et Tmin ≥ 21 °C (= 1). Un jour ≥ 40 °C = 1.",
       "en": "Paris heatwave criterion: 3-day mean Tmax ≥ 31 °C and Tmin ≥ 21 °C (= 1). A day ≥ 40 °C = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:01Z",
      "pub": null,
      "kind": "forecast",
      "area": "paris",
@@ -110,14 +110,14 @@
      "source": "weather",
      "link": "https://open-meteo.com/",
      "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "fb35a24fd3ba892a",
+     "sha": "224a3e248c5d1186",
      "rule": {
       "fr": "60 km/h = 0 ; 80 = 0,4 ; 110 = 1.",
       "en": "60 km/h = 0; 80 = 0.4; 110 = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:01Z",
      "pub": null,
      "kind": "forecast",
      "area": "paris",
@@ -136,14 +136,14 @@
      "source": "weather",
      "link": "https://open-meteo.com/",
      "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "fb35a24fd3ba892a",
+     "sha": "224a3e248c5d1186",
      "rule": {
       "fr": "0 °C = 0 ; −3 °C = 0,4 ; −8 °C = 1.",
       "en": "0 °C = 0; −3 °C = 0.4; −8 °C = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:01Z",
      "pub": null,
      "kind": "forecast",
      "area": "paris",
@@ -162,14 +162,14 @@
      "source": "weather",
      "link": "https://open-meteo.com/",
      "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "fb35a24fd3ba892a",
+     "sha": "224a3e248c5d1186",
      "rule": {
       "fr": "20 mm = 0 ; 40 = 0,5 ; 60 = 1 (risque d'inondation rapide).",
       "en": "20 mm = 0; 40 = 0.5; 60 = 1 (flash-flood risk)."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:01Z",
      "pub": null,
      "kind": "forecast",
      "area": "paris",
@@ -212,7 +212,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:02Z",
      "pub": "2026-12-30",
      "kind": "official",
      "area": "france",
@@ -238,7 +238,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:02Z",
      "pub": "2026-12-31T16:30:00+00:00",
      "kind": "observed",
      "area": "france",
@@ -265,20 +265,20 @@
       "fr": "Stations Diesel en rupture (Île-de-France)",
       "en": "Diesel stations out of stock (Île-de-France)"
      },
-     "value": "8 / 829 stations déclarantes (1.0%)",
+     "value": "7 / 829 stations déclarantes (0.8%)",
      "s": 0.0,
      "w": 0.8,
      "source": "fuel",
      "link": "https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/",
      "query": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=0&where=%28code_departement+in+%28%2275%22%2C%2277%22%2C%2278%22%2C%2291%22%2C%2292%22%2C%2293%22%2C%2294%22%2C%2295%22%29%29+and+gazole_rupture_type%3D%22temporaire%22+and+gazole_rupture_debut+%3E%3D+date%272026-12-17%27",
-     "sha": "737a35ed4ccc04fb3ec4bb7df81b7899",
+     "sha": "737a35ed4ccc04fb13cc33861c795ca1",
      "rule": {
       "fr": "Normal ≈ 8 %. 15 % = tension (0,5). 25 % = grave (1). Seules les ruptures temporaires déclarées depuis 14 jours comptent (les plus anciennes sont des lignes obsolètes). Mesure des ruptures déclarées par les stations, pas un recensement.",
       "en": "Normal ≈ 8 %. 15 % = tension (0.5). 25 % = severe (1). Only temporary stockouts declared in the last 14 days count (older ones are stale feed rows). Counts stockouts declared by stations, not a census."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:38Z",
+     "fetched": "2026-12-31T16:58:02Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -291,20 +291,20 @@
       "fr": "Stations SP95-E10 en rupture (Île-de-France)",
       "en": "SP95-E10 stations out of stock (Île-de-France)"
      },
-     "value": "29 / 791 stations déclarantes (3.7%)",
+     "value": "30 / 791 stations déclarantes (3.8%)",
      "s": 0.0,
      "w": 0.8,
      "source": "fuel",
      "link": "https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/",
      "query": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=0&where=%28code_departement+in+%28%2275%22%2C%2277%22%2C%2278%22%2C%2291%22%2C%2292%22%2C%2293%22%2C%2294%22%2C%2295%22%29%29+and+e10_rupture_type%3D%22temporaire%22+and+e10_rupture_debut+%3E%3D+date%272026-12-17%27",
-     "sha": "b1ac3877954aece8b9f0b0a977e67cff",
+     "sha": "b1ac3877954aece8f79870a828d4cb28",
      "rule": {
       "fr": "Normal ≈ 8 %. 15 % = tension (0,5). 25 % = grave (1). Seules les ruptures temporaires déclarées depuis 14 jours comptent (les plus anciennes sont des lignes obsolètes). Mesure des ruptures déclarées par les stations, pas un recensement.",
       "en": "Normal ≈ 8 %. 15 % = tension (0.5). 25 % = severe (1). Only temporary stockouts declared in the last 14 days count (older ones are stale feed rows). Counts stockouts declared by stations, not a census."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:38Z",
+     "fetched": "2026-12-31T16:58:03Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -323,7 +323,8 @@
    "down_since": null,
    "domain": "weather",
    "missing": [
-    "vigilance"
+    "vigilance",
+    "vigicrues"
    ],
    "indicators": [
     {
@@ -346,38 +347,9 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:03Z",
      "pub": "2026-12-31T16:40:00Z",
      "kind": "observed",
-     "area": "paris",
-     "fam": "flood"
-    },
-    {
-     "id": "flood.vigicrues",
-     "hazard": "flood",
-     "label": {
-      "fr": "Vigilance crues Vigicrues : Seine à Paris",
-      "en": "Vigicrues flood vigilance: Seine in Paris"
-     },
-     "value": {
-      "fr": "vert",
-      "en": "green"
-     },
-     "s": 0.0,
-     "w": 1.0,
-     "source": "vigicrues",
-     "link": "https://www.vigicrues.gouv.fr/",
-     "query": "https://www.vigicrues.gouv.fr/services/InfoVigiCru.geojson",
-     "sha": "aa4d9f2e82f2cf0e",
-     "rule": {
-      "fr": "Vert 0 ; jaune 0,25 ; orange 0,6 (plancher « Préparez-vous ») ; rouge 1 (plancher « Agissez »). Vigilance officielle du service de prévision des crues.",
-      "en": "Green 0; yellow 0.25; orange 0.6 (floor “Prepare”); red 1 (floor “Act”). Official flood-forecasting service vigilance."
-     },
-     "official": true,
-     "floor": 0,
-     "fetched": "2026-12-31T16:56:38Z",
-     "pub": null,
-     "kind": "official",
      "area": "paris",
      "fam": "flood"
     }
@@ -418,7 +390,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:02Z",
      "pub": null,
      "kind": "official",
      "area": "paris",
@@ -451,14 +423,14 @@
      "source": "news",
      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "09c47d7b83c9ab12",
+     "sha": "e29a56a8ef7090dd",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:39Z",
+     "fetched": "2026-12-31T16:58:04Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -484,7 +456,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:01Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -510,7 +482,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:01Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -536,7 +508,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:01Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -562,7 +534,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:02Z",
      "pub": null,
      "kind": "context",
      "area": "france",
@@ -594,15 +566,15 @@
      "w": 0.8,
      "source": "ioda",
      "link": "https://ioda.inetintel.cc.gatech.edu/country/FR",
-     "query": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/summary?entityType=country&entityCode=FR&from=1798649797&until=1798736197",
-     "sha": "7315ce720a99fa38",
+     "query": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/summary?entityType=country&entityCode=FR&from=1798649882&until=1798736282",
+     "sha": "2075abf6ccf8058f",
      "rule": {
       "fr": "Détection indépendante (Georgia Tech). 0 = 0 ; 1 = 0,5 ; 3 = 1.",
       "en": "Independent detection (Georgia Tech). 0 = 0; 1 = 0.5; 3 = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:37Z",
+     "fetched": "2026-12-31T16:58:03Z",
      "pub": null,
      "kind": "observed",
      "area": "france",
@@ -621,14 +593,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "09c47d7b83c9ab12",
+     "sha": "e29a56a8ef7090dd",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:39Z",
+     "fetched": "2026-12-31T16:58:04Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -668,7 +640,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:38Z",
+     "fetched": "2026-12-31T16:58:03Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -687,14 +659,14 @@
      "source": "news",
      "link": "https://www.cert.ssi.gouv.fr/alerte/",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "09c47d7b83c9ab12",
+     "sha": "e29a56a8ef7090dd",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:56:39Z",
+     "fetched": "2026-12-31T16:58:04Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -2352,7 +2324,7 @@
    "ok": true,
    "err": null,
    "n": 2,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2365,7 +2337,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2378,7 +2350,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2391,7 +2363,7 @@
    "ok": true,
    "err": null,
    "n": 4,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 360,
    "kind": "forecast",
@@ -2404,7 +2376,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2417,7 +2389,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2430,7 +2402,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2443,7 +2415,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2456,7 +2428,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 360,
    "kind": "context",
@@ -2469,7 +2441,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2492,11 +2464,11 @@
   "vigicrues": {
    "name": "Vigicrues flood vigilance (official)",
    "link": "https://www.vigicrues.gouv.fr/",
-   "ok": true,
-   "err": null,
-   "n": 1,
+   "ok": false,
+   "err": "URLError: <urlopen error timed out>",
+   "n": 0,
    "last_ok": "2026-12-31T16:56:36Z",
-   "status": "current",
+   "status": "late",
    "every": 360,
    "kind": "official",
    "area": "paris",
@@ -2508,7 +2480,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2521,7 +2493,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 60,
    "kind": "reported",
@@ -2534,7 +2506,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-31T16:56:36Z",
+   "last_ok": "2026-12-31T16:58:01Z",
    "status": "current",
    "every": 43200,
    "kind": "context",
@@ -2544,44 +2516,50 @@
  },
  "context": {
   "traffic": {
-   "n": 70,
-   "closed": 35,
+   "n": 61,
+   "closed": 33,
    "items": [
     {
-     "street": "Av Marceau",
-     "what": "Av Marceau",
+     "street": "Presbourg",
+     "what": "Av Hoche",
      "closed": true,
-     "until": "2026-12-31T19:06:28Z"
+     "until": "2026-12-31T17:30:43Z"
     },
     {
-     "street": "Av Iena",
-     "what": "Av Iena",
+     "street": "Tilsitt",
+     "what": "Av Hoche",
      "closed": true,
-     "until": "2026-12-31T19:07:00Z"
+     "until": "2026-12-31T17:30:43Z"
     },
     {
-     "street": "Av de Iena",
-     "what": "Av Iena",
+     "street": "Av de Wagram",
+     "what": "Av Victor Hugo",
      "closed": true,
-     "until": "2026-12-31T19:07:00Z"
+     "until": "2026-12-31T17:33:00Z"
     },
     {
-     "street": "Winston Churchill",
-     "what": "Winston Churchill",
+     "street": "Av Foch",
+     "what": "Av Victor Hugo",
      "closed": true,
-     "until": "2026-12-31T19:12:00Z"
+     "until": "2026-12-31T17:33:00Z"
     },
     {
-     "street": "Rond Point des Champs Elysees",
-     "what": "Rond Point des Champs Elysées",
+     "street": "Av de Friedland",
+     "what": "Av Victor Hugo",
      "closed": true,
-     "until": "2026-12-31T19:17:43Z"
+     "until": "2026-12-31T17:33:00Z"
     },
     {
-     "street": "Av Franklin Roosevelt",
-     "what": "Rond Point des Champs Elysées",
+     "street": "Av de la Grande Armee",
+     "what": "Av Victor Hugo",
      "closed": true,
-     "until": "2026-12-31T19:17:43Z"
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Victor Hugo",
+     "what": "Av Victor Hugo",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
     },
     {
      "street": "Av Champs Elysees",
@@ -2596,8 +2574,86 @@
      "until": "2027-01-01T06:10:00Z"
     },
     {
+     "street": "Av Foch",
+     "what": "Av Foch",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Carnot",
+     "what": "Av Hoche",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Marceau",
+     "what": "Av Victor Hugo",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av de la Grande Armee",
+     "what": "Av de la Grande Armée",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av de Friedland",
+     "what": "Av de Friedland",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Grande Armee",
+     "what": "Av de la Grande Armée",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Franklin Roosevelt",
+     "what": "Rond Point des Champs Elysées",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Hoche",
+     "what": "Av Hoche",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
      "street": "Av des Champs Elysees",
      "what": "Av des Champs Elysées",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av de Iena",
+     "what": "Av Victor Hugo",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Friedland",
+     "what": "Av de Friedland",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Kleber",
+     "what": "Av Hoche",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Iena",
+     "what": "Av Victor Hugo",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Winston Churchill",
+     "what": "Winston Churchill",
      "closed": true,
      "until": "2027-01-01T06:10:00Z"
     },
@@ -2608,129 +2664,45 @@
      "until": "2027-01-01T06:10:00Z"
     },
     {
-     "street": "Tilsitt",
-     "what": "Av Hoche",
+     "street": "Rond Point des Champs Elysees",
+     "what": "Rond Point des Champs Elysées",
      "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Grande Armee",
-     "what": "Av de la Grande Armée",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Foch",
-     "what": "Av Foch",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Presbourg",
-     "what": "Av Hoche",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Foch",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Victor Hugo",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av de Friedland",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av de Friedland",
-     "what": "Av de Friedland",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av de la Grande Armee",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Marceau",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Hoche",
-     "what": "Av Hoche",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
+     "until": "2027-01-01T06:10:00Z"
     },
     {
      "street": "Av de Iena",
-     "what": "Av Victor Hugo",
+     "what": "Av Iena",
      "closed": true,
-     "until": "2027-01-01T06:30:00Z"
+     "until": "2027-01-01T06:10:00Z"
     },
     {
-     "street": "Av de la Grande Armee",
-     "what": "Av de la Grande Armée",
+     "street": "Av Iena",
+     "what": "Av Iena",
      "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Friedland",
-     "what": "Av de Friedland",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av de Wagram",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
+     "until": "2027-01-01T06:10:00Z"
     },
     {
      "street": "AV Friedland",
      "what": "Av de Friedland",
      "closed": true,
-     "until": "2027-01-01T06:30:00Z"
+     "until": "2027-01-01T06:10:00Z"
     },
     {
-     "street": "Av Mac Mahon",
-     "what": "Av Hoche",
+     "street": "Bd Pershing",
+     "what": "Travaux",
      "closed": true,
-     "until": "2027-01-01T06:30:00Z"
+     "until": "2027-08-28T17:00:00Z"
     },
     {
-     "street": "Av Kleber",
-     "what": "Av Hoche",
+     "street": "Bd Pershing-Souterrain Maillot",
+     "what": "Travaux",
      "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Carnot",
-     "what": "Av Hoche",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
-    },
-    {
-     "street": "Av Iena",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2027-01-01T06:30:00Z"
+     "until": "2027-08-28T17:00:00Z"
     }
    ],
-   "fetched": "2026-12-31T16:56:37Z",
+   "fetched": "2026-12-31T16:58:02Z",
    "link": "https://opendata.paris.fr/explore/dataset/circulation_evenement/",
-   "sha": "bf892ac370cecd2a"
+   "sha": "2807d2cb71139ca2"
   },
   "news": {
    "items": [
@@ -2869,7 +2841,7 @@
      "n": 20
     }
    ],
-   "fetched": "2026-12-31T16:56:39Z",
+   "fetched": "2026-12-31T16:58:04Z",
    "themes": {
     "transport": {
      "fr": "Transports et mobilisation",
@@ -2912,7 +2884,7 @@
      "en": "Health"
     }
    },
-   "sha": "09c47d7b83c9ab12",
+   "sha": "e29a56a8ef7090dd",
    "rule": {
     "fr": "Titres de moins de 36 h contenant un mot-clé de crise ET une référence à Paris/Île-de-France (ou à la France). Aucune interprétation : le titre est affiché tel que publié, avec le mot déclencheur.",
     "en": "Headlines under 36 h old containing a crisis keyword AND a reference to Paris/Île-de-France (or France). No interpretation: the headline is shown as published, with the trigger word."
