@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:58:01Z",
+ "generated": "2026-12-31T17:38:42Z",
  "repo": "https://github.com/dsleo/semaphore",
  "shadow": false,
  "coverage": {
@@ -25,12 +25,12 @@
    "link": "https://vigieau.gouv.fr",
    "area": "paris",
    "pub": null,
-   "fetched": "2026-12-31T16:58:02Z"
+   "fetched": "2026-12-31T17:38:43Z"
   }
  ],
  "headline": {
   "level": 1,
-  "score": 24,
+  "score": 22,
   "systemic": false,
   "top": [
    "weather"
@@ -58,20 +58,20 @@
       "fr": "Chaleur prévue (7 jours)",
       "en": "Forecast heat (7 days)"
      },
-     "value": "Tmax max 13 °C · Tmin max 8 °C · 3 j. depuis 2026-12-31: 8.4/4.0 °C",
+     "value": "Tmax max 13 °C · Tmin max 8 °C · 3 j. depuis 2026-12-31: 8.7/4.0 °C",
      "s": 0.0,
      "w": 0.7,
      "source": "weather",
      "link": "https://open-meteo.com/",
      "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "224a3e248c5d1186",
+     "sha": "cd6227f4d7371c31",
      "rule": {
       "fr": "Seuil canicule Paris : moyenne 3 j. Tmax ≥ 31 °C et Tmin ≥ 21 °C (= 1). Un jour ≥ 40 °C = 1.",
       "en": "Paris heatwave criterion: 3-day mean Tmax ≥ 31 °C and Tmin ≥ 21 °C (= 1). A day ≥ 40 °C = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:01Z",
+     "fetched": "2026-12-31T17:38:42Z",
      "pub": null,
      "kind": "forecast",
      "area": "paris",
@@ -81,8 +81,8 @@
   },
   "weather": {
    "level": 1,
-   "R": 23.9,
-   "H": 34.2,
+   "R": 21.0,
+   "H": 30.0,
    "cand": 0,
    "held": {
     "why": "hysteresis",
@@ -104,20 +104,20 @@
       "fr": "Rafales prévues (3 jours)",
       "en": "Forecast gusts (3 days)"
      },
-     "value": "84 km/h",
-     "s": 0.488,
+     "value": "81 km/h",
+     "s": 0.428,
      "w": 0.7,
      "source": "weather",
      "link": "https://open-meteo.com/",
      "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "224a3e248c5d1186",
+     "sha": "cd6227f4d7371c31",
      "rule": {
       "fr": "60 km/h = 0 ; 80 = 0,4 ; 110 = 1.",
       "en": "60 km/h = 0; 80 = 0.4; 110 = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:01Z",
+     "fetched": "2026-12-31T17:38:42Z",
      "pub": null,
      "kind": "forecast",
      "area": "paris",
@@ -136,14 +136,14 @@
      "source": "weather",
      "link": "https://open-meteo.com/",
      "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "224a3e248c5d1186",
+     "sha": "cd6227f4d7371c31",
      "rule": {
       "fr": "0 °C = 0 ; −3 °C = 0,4 ; −8 °C = 1.",
       "en": "0 °C = 0; −3 °C = 0.4; −8 °C = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:01Z",
+     "fetched": "2026-12-31T17:38:42Z",
      "pub": null,
      "kind": "forecast",
      "area": "paris",
@@ -162,14 +162,14 @@
      "source": "weather",
      "link": "https://open-meteo.com/",
      "query": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&timezone=Europe%2FParis&forecast_days=7&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,wind_gusts_10m_max",
-     "sha": "224a3e248c5d1186",
+     "sha": "cd6227f4d7371c31",
      "rule": {
       "fr": "20 mm = 0 ; 40 = 0,5 ; 60 = 1 (risque d'inondation rapide).",
       "en": "20 mm = 0; 40 = 0.5; 60 = 1 (flash-flood risk)."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:01Z",
+     "fetched": "2026-12-31T17:38:42Z",
      "pub": null,
      "kind": "forecast",
      "area": "paris",
@@ -212,7 +212,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:02Z",
+     "fetched": "2026-12-31T17:38:43Z",
      "pub": "2026-12-30",
      "kind": "official",
      "area": "france",
@@ -225,21 +225,21 @@
       "fr": "Consommation nationale vs prévision",
       "en": "National load vs forecast"
      },
-     "value": "61117 / 60500 MW (101%)",
+     "value": "62377 / 61750 MW (101%)",
      "s": 0.0,
      "w": 0.8,
      "source": "eco2mix",
      "link": "https://www.rte-france.com/eco2mix",
      "query": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-tr/records?limit=1&where=consommation+is+not+null&order_by=date_heure+desc&select=date_heure%2Cconsommation%2Cprevision_j",
-     "sha": "09d0dbb59b3a9b4b",
+     "sha": "1fff9fbec68e23ac",
      "rule": {
       "fr": "Écart > 6 % entre consommation réelle et prévue : anomalie ; > 20 % : effondrement ou pic extrême.",
       "en": "Gap > 6 % between actual and forecast load = anomaly; > 20 % = collapse or extreme peak."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:02Z",
-     "pub": "2026-12-31T16:30:00+00:00",
+     "fetched": "2026-12-31T17:38:43Z",
+     "pub": "2026-12-31T17:15:00+00:00",
      "kind": "observed",
      "area": "france",
      "fam": "rte"
@@ -265,20 +265,20 @@
       "fr": "Stations Diesel en rupture (Île-de-France)",
       "en": "Diesel stations out of stock (Île-de-France)"
      },
-     "value": "7 / 829 stations déclarantes (0.8%)",
+     "value": "8 / 829 stations déclarantes (1.0%)",
      "s": 0.0,
      "w": 0.8,
      "source": "fuel",
      "link": "https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/",
      "query": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=0&where=%28code_departement+in+%28%2275%22%2C%2277%22%2C%2278%22%2C%2291%22%2C%2292%22%2C%2293%22%2C%2294%22%2C%2295%22%29%29+and+gazole_rupture_type%3D%22temporaire%22+and+gazole_rupture_debut+%3E%3D+date%272026-12-17%27",
-     "sha": "737a35ed4ccc04fb13cc33861c795ca1",
+     "sha": "737a35ed4ccc04fb3ec4bb7df81b7899",
      "rule": {
       "fr": "Normal ≈ 8 %. 15 % = tension (0,5). 25 % = grave (1). Seules les ruptures temporaires déclarées depuis 14 jours comptent (les plus anciennes sont des lignes obsolètes). Mesure des ruptures déclarées par les stations, pas un recensement.",
       "en": "Normal ≈ 8 %. 15 % = tension (0.5). 25 % = severe (1). Only temporary stockouts declared in the last 14 days count (older ones are stale feed rows). Counts stockouts declared by stations, not a census."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:02Z",
+     "fetched": "2026-12-31T17:38:43Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -291,20 +291,20 @@
       "fr": "Stations SP95-E10 en rupture (Île-de-France)",
       "en": "SP95-E10 stations out of stock (Île-de-France)"
      },
-     "value": "30 / 791 stations déclarantes (3.8%)",
+     "value": "31 / 791 stations déclarantes (3.9%)",
      "s": 0.0,
      "w": 0.8,
      "source": "fuel",
      "link": "https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/",
      "query": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/prix-des-carburants-en-france-flux-instantane-v2/records?limit=0&where=%28code_departement+in+%28%2275%22%2C%2277%22%2C%2278%22%2C%2291%22%2C%2292%22%2C%2293%22%2C%2294%22%2C%2295%22%29%29+and+e10_rupture_type%3D%22temporaire%22+and+e10_rupture_debut+%3E%3D+date%272026-12-17%27",
-     "sha": "b1ac3877954aece8f79870a828d4cb28",
+     "sha": "b1ac3877954aece8e56d65dc293b686c",
      "rule": {
       "fr": "Normal ≈ 8 %. 15 % = tension (0,5). 25 % = grave (1). Seules les ruptures temporaires déclarées depuis 14 jours comptent (les plus anciennes sont des lignes obsolètes). Mesure des ruptures déclarées par les stations, pas un recensement.",
       "en": "Normal ≈ 8 %. 15 % = tension (0.5). 25 % = severe (1). Only temporary stockouts declared in the last 14 days count (older ones are stale feed rows). Counts stockouts declared by stations, not a census."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:03Z",
+     "fetched": "2026-12-31T17:38:44Z",
      "pub": null,
      "kind": "observed",
      "area": "idf",
@@ -340,15 +340,15 @@
      "source": "seine",
      "link": "https://www.vigicrues.gouv.fr",
      "query": "https://hubeau.eaufrance.fr/api/v2/hydrometrie/observations_tr?code_entite=F700000103&grandeur_hydro=H&size=100&sort=desc&fields=date_obs,resultat_obs",
-     "sha": "7f049e3d578a0788",
+     "sha": "9dd24c055b53ed6c",
      "rule": {
       "fr": "Niveau 3 m = 0 ; 4 m = 0,4 ; 5 m = 0,8 ; 6 m = 1 (repères de crues 2016/2018 : ≈ 6 m). Montée > 0,3 m/jour compte. Seuils à confirmer avec Vigicrues.",
       "en": "Level 3 m = 0; 4 m = 0.4; 5 m = 0.8; 6 m = 1 (2016/2018 floods ≈ 6 m). Rise > 0.3 m/day counts. Thresholds to confirm with Vigicrues."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:03Z",
-     "pub": "2026-12-31T16:40:00Z",
+     "fetched": "2026-12-31T17:38:44Z",
+     "pub": "2026-12-31T17:20:00Z",
      "kind": "observed",
      "area": "paris",
      "fam": "flood"
@@ -390,7 +390,7 @@
      },
      "official": true,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:02Z",
+     "fetched": "2026-12-31T17:38:43Z",
      "pub": null,
      "kind": "official",
      "area": "paris",
@@ -417,20 +417,20 @@
       "fr": "Cyberattaques en France relayées par la presse (36 h)",
       "en": "Cyberattacks in France reported by the press (36 h)"
      },
-     "value": "4 événement(s), 4 média(s) : Le ministère de l'Intérieur confirme que \"des données à caractère personnel\" ont pu être d",
+     "value": "5 événement(s), 4 média(s) : Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intéri",
      "s": 0.7,
      "w": 0.4,
      "source": "news",
      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "e29a56a8ef7090dd",
+     "sha": "bd069f5883554718",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:04Z",
+     "fetched": "2026-12-31T17:38:45Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -456,7 +456,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:01Z",
+     "fetched": "2026-12-31T17:38:42Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -482,7 +482,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:01Z",
+     "fetched": "2026-12-31T17:38:42Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -508,7 +508,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:01Z",
+     "fetched": "2026-12-31T17:38:42Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -534,7 +534,7 @@
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:02Z",
+     "fetched": "2026-12-31T17:38:43Z",
      "pub": null,
      "kind": "context",
      "area": "france",
@@ -566,15 +566,15 @@
      "w": 0.8,
      "source": "ioda",
      "link": "https://ioda.inetintel.cc.gatech.edu/country/FR",
-     "query": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/summary?entityType=country&entityCode=FR&from=1798649882&until=1798736282",
-     "sha": "2075abf6ccf8058f",
+     "query": "https://api.ioda.inetintel.cc.gatech.edu/v2/outages/summary?entityType=country&entityCode=FR&from=1798652323&until=1798738723",
+     "sha": "06324e6cf7391143",
      "rule": {
       "fr": "Détection indépendante (Georgia Tech). 0 = 0 ; 1 = 0,5 ; 3 = 1.",
       "en": "Independent detection (Georgia Tech). 0 = 0; 1 = 0.5; 3 = 1."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:03Z",
+     "fetched": "2026-12-31T17:38:43Z",
      "pub": null,
      "kind": "observed",
      "area": "france",
@@ -593,14 +593,14 @@
      "source": "news",
      "link": "https://www.cybermalveillance.gouv.fr",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "e29a56a8ef7090dd",
+     "sha": "bd069f5883554718",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:04Z",
+     "fetched": "2026-12-31T17:38:45Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -633,14 +633,14 @@
      "source": "ransomlook",
      "link": "https://www.ransomlook.io",
      "query": "https://www.ransomlook.io/api/recent",
-     "sha": "37b5ca45efaf1eb8",
+     "sha": "c21f306008421b18",
      "rule": {
       "fr": "Heuristique : domaine en .fr + mot-clé secteur. Les effets en rayon arrivent en 2-5 jours. 1 = 0,3 ; 3 = 0,6.",
       "en": "Heuristic: .fr domain + sector keyword. Shelf effects follow in 2-5 days. 1 = 0.3; 3 = 0.6."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:03Z",
+     "fetched": "2026-12-31T17:38:44Z",
      "pub": null,
      "kind": "context",
      "area": "world",
@@ -659,14 +659,14 @@
      "source": "news",
      "link": "https://www.cert.ssi.gouv.fr/alerte/",
      "query": "https://www.francetvinfo.fr/titres.rss, https://www.francebleu.fr/rss/a-la-une.xml, https://www.20minutes.fr/feeds/rss-une.xml, https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml, https://www.rfi.fr/fr/france/rss, https://www.lemonde.fr/paris/rss_full.xml",
-     "sha": "e29a56a8ef7090dd",
+     "sha": "bd069f5883554718",
      "rule": {
       "fr": "Mots-clés cyber (cyberattaque, rançongiciel, piratage…) + secteur. On compte les événements distincts, pas les médias : plusieurs médias qui reprennent la même histoire valent un seul événement. 1 = 0,2 ; 2 = 0,5 ; 3+ = 0,7. Poids plafonné : la presse seule ne peut pas dépasser « À surveiller » ou « Préparez-vous ».",
       "en": "Cyber keywords (cyberattack, ransomware, hacking…) + sector. Counts distinct events, not outlets: several outlets repeating one story are one event. 1 = 0.2; 2 = 0.5; 3+ = 0.7. Weight capped: press alone cannot go beyond “Be aware” or “Prepare”."
      },
      "official": false,
      "floor": 0,
-     "fetched": "2026-12-31T16:58:04Z",
+     "fetched": "2026-12-31T17:38:45Z",
      "pub": null,
      "kind": "reported",
      "area": "france",
@@ -2324,7 +2324,7 @@
    "ok": true,
    "err": null,
    "n": 2,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2337,7 +2337,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2350,7 +2350,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2363,7 +2363,7 @@
    "ok": true,
    "err": null,
    "n": 4,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 360,
    "kind": "forecast",
@@ -2376,7 +2376,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2389,7 +2389,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 1440,
    "kind": "official",
@@ -2402,7 +2402,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2415,7 +2415,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 1440,
    "kind": "context",
@@ -2428,7 +2428,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 360,
    "kind": "context",
@@ -2441,7 +2441,7 @@
    "ok": true,
    "err": null,
    "n": 1,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 60,
    "kind": "observed",
@@ -2452,7 +2452,7 @@
    "name": "Météo-France vigilance (official, via Opendatasoft)",
    "link": "https://vigilance.meteofrance.fr",
    "ok": false,
-   "err": "RuntimeError: vigilance bulletin is 337 h old",
+   "err": "RuntimeError: vigilance bulletin is 338 h old",
    "n": 0,
    "last_ok": "2026-12-18T09:29:43Z",
    "status": "down",
@@ -2480,7 +2480,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 30,
    "kind": "observed",
@@ -2493,7 +2493,7 @@
    "ok": true,
    "err": null,
    "n": 3,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 60,
    "kind": "reported",
@@ -2506,7 +2506,7 @@
    "ok": true,
    "err": null,
    "n": 0,
-   "last_ok": "2026-12-31T16:58:01Z",
+   "last_ok": "2026-12-31T17:38:42Z",
    "status": "current",
    "every": 43200,
    "kind": "context",
@@ -2516,39 +2516,9 @@
  },
  "context": {
   "traffic": {
-   "n": 61,
-   "closed": 33,
+   "n": 70,
+   "closed": 35,
    "items": [
-    {
-     "street": "Presbourg",
-     "what": "Av Hoche",
-     "closed": true,
-     "until": "2026-12-31T17:30:43Z"
-    },
-    {
-     "street": "Tilsitt",
-     "what": "Av Hoche",
-     "closed": true,
-     "until": "2026-12-31T17:30:43Z"
-    },
-    {
-     "street": "Av de Wagram",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2026-12-31T17:33:00Z"
-    },
-    {
-     "street": "Av Foch",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2026-12-31T17:33:00Z"
-    },
-    {
-     "street": "Av de Friedland",
-     "what": "Av Victor Hugo",
-     "closed": true,
-     "until": "2026-12-31T17:33:00Z"
-    },
     {
      "street": "Av de la Grande Armee",
      "what": "Av Victor Hugo",
@@ -2586,6 +2556,12 @@
      "until": "2027-01-01T06:10:00Z"
     },
     {
+     "street": "Av de Wagram",
+     "what": "Av Victor Hugo",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
      "street": "Av Marceau",
      "what": "Av Victor Hugo",
      "closed": true,
@@ -2604,8 +2580,20 @@
      "until": "2027-01-01T06:10:00Z"
     },
     {
+     "street": "Presbourg",
+     "what": "Av Hoche",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
      "street": "Av Grande Armee",
      "what": "Av de la Grande Armée",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Tilsitt",
+     "what": "Av Hoche",
      "closed": true,
      "until": "2027-01-01T06:10:00Z"
     },
@@ -2624,6 +2612,12 @@
     {
      "street": "Av des Champs Elysees",
      "what": "Av des Champs Elysées",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
+     "street": "Av Foch",
+     "what": "Av Victor Hugo",
      "closed": true,
      "until": "2027-01-01T06:10:00Z"
     },
@@ -2670,6 +2664,12 @@
      "until": "2027-01-01T06:10:00Z"
     },
     {
+     "street": "Av de Friedland",
+     "what": "Av Victor Hugo",
+     "closed": true,
+     "until": "2027-01-01T06:10:00Z"
+    },
+    {
      "street": "Av de Iena",
      "what": "Av Iena",
      "closed": true,
@@ -2688,21 +2688,21 @@
      "until": "2027-01-01T06:10:00Z"
     },
     {
-     "street": "Bd Pershing",
-     "what": "Travaux",
+     "street": "Av Mac Mahon",
+     "what": "Av Hoche",
      "closed": true,
-     "until": "2027-08-28T17:00:00Z"
+     "until": "2027-01-01T06:10:00Z"
     },
     {
-     "street": "Bd Pershing-Souterrain Maillot",
-     "what": "Travaux",
+     "street": "Av Marceau",
+     "what": "Av Marceau",
      "closed": true,
-     "until": "2027-08-28T17:00:00Z"
+     "until": "2027-01-01T06:10:00Z"
     }
    ],
-   "fetched": "2026-12-31T16:58:02Z",
+   "fetched": "2026-12-31T17:38:43Z",
    "link": "https://opendata.paris.fr/explore/dataset/circulation_evenement/",
-   "sha": "2807d2cb71139ca2"
+   "sha": "86ac345f01f7f2be"
   },
   "news": {
    "items": [
@@ -2716,6 +2716,15 @@
      "kw": "grève"
     },
     {
+     "title": "Cyberattaques : Cartes d’identité, passeports… Le site France Titres suspendu à son tour",
+     "link": "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour?at_medium=display&at_campaign=149",
+     "source": "20 Minutes",
+     "published": "2026-12-31T15:50:55Z",
+     "theme": "digital",
+     "scope": "france",
+     "kw": "cyberattaque"
+    },
+    {
      "title": "Tempête Éric : le trafic ferroviaire perturbé en Nouvelle-Aquitaine pour la Saint-Sylvestre et le Nouvel An",
      "link": "https://www.ici.fr/nouvelle-aquitaine/alerte-vents-forts-le-trafic-ferroviaire-perturbe-en-nouvelle-aquitaine-pour-la-saint-sylvestre-et-le-nouvel-an-1439300?at_medium=lien_RSS&at_locale=56",
      "source": "ici (France Bleu)",
@@ -2725,7 +2734,7 @@
      "kw": "sncf"
     },
     {
-     "title": "Le ministère de l'Intérieur confirme que \"des données à caractère personnel\" ont pu être dérobées\", après la cyberattaque de France Titres",
+     "title": "Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo",
      "published": "2026-12-31T15:13:36Z",
@@ -2841,7 +2850,7 @@
      "n": 20
     }
    ],
-   "fetched": "2026-12-31T16:58:04Z",
+   "fetched": "2026-12-31T17:38:45Z",
    "themes": {
     "transport": {
      "fr": "Transports et mobilisation",
@@ -2884,7 +2893,7 @@
      "en": "Health"
     }
    },
-   "sha": "e29a56a8ef7090dd",
+   "sha": "bd069f5883554718",
    "rule": {
     "fr": "Titres de moins de 36 h contenant un mot-clé de crise ET une référence à Paris/Île-de-France (ou à la France). Aucune interprétation : le titre est affiché tel que publié, avec le mot déclencheur.",
     "en": "Headlines under 36 h old containing a crisis keyword AND a reference to Paris/Île-de-France (or France). No interpretation: the headline is shown as published, with the trigger word."
