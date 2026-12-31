@@ -53,5 +53,21 @@
     "value": "89 km/h"
    }
   ]
+ },
+ {
+  "ts": "2026-12-31T13:52:12Z",
+  "hazard": "weather",
+  "from": 0,
+  "to": 1,
+  "R": 25.5,
+  "why": [
+   {
+    "label": {
+     "fr": "Rafales prévues (3 jours)",
+     "en": "Forecast gusts (3 days)"
+    },
+    "value": "86 km/h"
+   }
+  ]
  }
 ]
